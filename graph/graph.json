@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-12",
+  "built_at": "2026-12-02",
   "builder": "tools/build_graph.py",
   "method": {
     "pass1": "确定性解析 [[双链]] → EXTRACTED",
@@ -7,13 +7,45 @@
     "clustering": "Louvain 第一层（贪心模块度优化，纯标准库实现）"
   },
   "stats": {
-    "nodes": 96,
-    "edges": 538,
-    "extracted": 524,
-    "inferred": 14,
-    "communities": 12
+    "nodes": 109,
+    "edges": 569,
+    "extracted": 554,
+    "inferred": 15,
+    "communities": 14
   },
   "nodes": [
+    {
+      "id": "AdvertisingAgencySystem",
+      "label": "广告代理制",
+      "type": "concept",
+      "tags": [
+        "广告史",
+        "广告公司",
+        "媒介经济",
+        "行业制度"
+      ],
+      "sources": [],
+      "path": "concepts/AdvertisingAgencySystem.md",
+      "updated": "2026-12-02",
+      "community": 0,
+      "degree": 2
+    },
+    {
+      "id": "AdvertisingDreamMaking",
+      "label": "广告的造梦功能",
+      "type": "concept",
+      "tags": [
+        "广告理论",
+        "消费文化",
+        "时代情绪",
+        "广告史"
+      ],
+      "sources": [],
+      "path": "concepts/AdvertisingDreamMaking.md",
+      "updated": "2026-12-02",
+      "community": 9,
+      "degree": 4
+    },
     {
       "id": "AgendaSetting",
       "label": "议程设置（Agenda Setting）",
@@ -28,7 +60,7 @@
       "sources": [],
       "path": "concepts/AgendaSetting.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 6
     },
     {
@@ -48,7 +80,7 @@
       ],
       "path": "concepts/Agent.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 28
     },
     {
@@ -66,6 +98,24 @@
       "updated": "2026-10-19",
       "community": 2,
       "degree": 7
+    },
+    {
+      "id": "AnachronisticBackfill",
+      "label": "当代概念回填古代（Anachronistic Backfill）",
+      "type": "concept",
+      "tags": [
+        "历史叙事",
+        "考古",
+        "影视批评",
+        "史观"
+      ],
+      "sources": [
+        "通识整理"
+      ],
+      "path": "concepts/AnachronisticBackfill.md",
+      "updated": "2026-12-02",
+      "community": 3,
+      "degree": 3
     },
     {
       "id": "Anonymity",
@@ -96,7 +146,7 @@
       "sources": [],
       "path": "concepts/AschConformityExperiment.md",
       "updated": "2026-10-19",
-      "community": 0,
+      "community": 2,
       "degree": 7
     },
     {
@@ -112,7 +162,7 @@
       "sources": [],
       "path": "concepts/Automation.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 7
     },
     {
@@ -128,8 +178,8 @@
       "sources": [],
       "path": "concepts/BargainingPower.md",
       "updated": "2026-10-21",
-      "community": 9,
-      "degree": 3
+      "community": 0,
+      "degree": 4
     },
     {
       "id": "BiasOfCommunication",
@@ -145,8 +195,40 @@
       "sources": [],
       "path": "concepts/BiasOfCommunication.md",
       "updated": "2026-09-15",
-      "community": 6,
-      "degree": 6
+      "community": 4,
+      "degree": 8
+    },
+    {
+      "id": "BrandAdvertisingVsProductAdvertising",
+      "label": "品牌广告与产品广告",
+      "type": "concept",
+      "tags": [
+        "广告类型",
+        "品牌战略",
+        "广告史",
+        "创意评估"
+      ],
+      "sources": [],
+      "path": "concepts/BrandAdvertisingVsProductAdvertising.md",
+      "updated": "2026-12-02",
+      "community": 1,
+      "degree": 2
+    },
+    {
+      "id": "CentralKitchenContentModel",
+      "label": "中央厨房模式",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "媒体融合",
+        "内容生产",
+        "组织方式"
+      ],
+      "sources": [],
+      "path": "concepts/CentralKitchenContentModel.md",
+      "updated": "2026-12-02",
+      "community": 11,
+      "degree": 2
     },
     {
       "id": "ClassAndObject",
@@ -160,7 +242,7 @@
       "sources": [],
       "path": "concepts/ClassAndObject.md",
       "updated": "2026-10-24",
-      "community": 9,
+      "community": 11,
       "degree": 7
     },
     {
@@ -193,7 +275,7 @@
       "sources": [],
       "path": "concepts/CommonMeaningSpace.md",
       "updated": "2026-10-12",
-      "community": 4,
+      "community": 6,
       "degree": 11
     },
     {
@@ -208,7 +290,7 @@
       "sources": [],
       "path": "concepts/CommunicationStudies.md",
       "updated": "2026-09-15",
-      "community": 1,
+      "community": 8,
       "degree": 14
     },
     {
@@ -224,7 +306,7 @@
       "sources": [],
       "path": "concepts/ConceptAsTool.md",
       "updated": "2026-10-21",
-      "community": 9,
+      "community": 11,
       "degree": 3
     },
     {
@@ -240,8 +322,24 @@
       "sources": [],
       "path": "concepts/Conformity.md",
       "updated": "2026-10-19",
-      "community": 0,
+      "community": 2,
       "degree": 9
+    },
+    {
+      "id": "ConsumerNationalismGuohuoAds",
+      "label": "消费民族主义与国货广告",
+      "type": "concept",
+      "tags": [
+        "广告史",
+        "消费文化",
+        "民族主义",
+        "近代报刊"
+      ],
+      "sources": [],
+      "path": "concepts/ConsumerNationalismGuohuoAds.md",
+      "updated": "2026-12-02",
+      "community": 8,
+      "degree": 4
     },
     {
       "id": "Context",
@@ -261,7 +359,7 @@
       ],
       "path": "concepts/Context.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 30
     },
     {
@@ -281,8 +379,24 @@
       ],
       "path": "concepts/ContextManagement.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 17
+    },
+    {
+      "id": "CorporateIdentitySystem",
+      "label": "CI 企业形象识别",
+      "type": "concept",
+      "tags": [
+        "品牌",
+        "企业形象",
+        "广告史",
+        "理论引进"
+      ],
+      "sources": [],
+      "path": "concepts/CorporateIdentitySystem.md",
+      "updated": "2026-12-02",
+      "community": 1,
+      "degree": 3
     },
     {
       "id": "CrisisPRGoldenHours",
@@ -330,7 +444,7 @@
       "sources": [],
       "path": "concepts/CultivationTheory.md",
       "updated": "2026-09-15",
-      "community": 6,
+      "community": 8,
       "degree": 5
     },
     {
@@ -347,8 +461,8 @@
       "sources": [],
       "path": "concepts/CultureIndustry.md",
       "updated": "2026-09-15",
-      "community": 4,
-      "degree": 3
+      "community": 6,
+      "degree": 6
     },
     {
       "id": "EncodingDecoding",
@@ -364,7 +478,7 @@
       "sources": [],
       "path": "concepts/EncodingDecoding.md",
       "updated": "2026-09-15",
-      "community": 4,
+      "community": 6,
       "degree": 7
     },
     {
@@ -380,8 +494,8 @@
       "sources": [],
       "path": "concepts/Gatekeeping.md",
       "updated": "2026-09-15",
-      "community": 7,
-      "degree": 9
+      "community": 8,
+      "degree": 10
     },
     {
       "id": "GoldenAgeOfCommunication",
@@ -396,7 +510,7 @@
       "sources": [],
       "path": "concepts/GoldenAgeOfCommunication.md",
       "updated": "2026-10-12",
-      "community": 1,
+      "community": 8,
       "degree": 14
     },
     {
@@ -428,7 +542,7 @@
       "sources": [],
       "path": "concepts/GroupPressureAndInformationPressure.md",
       "updated": "2026-10-19",
-      "community": 0,
+      "community": 2,
       "degree": 9
     },
     {
@@ -448,6 +562,42 @@
       "degree": 8
     },
     {
+      "id": "HeritageLicensingPricingParadox",
+      "label": "文化授权定价悖论（Heritage Licensing Pricing Paradox）",
+      "type": "concept",
+      "tags": [
+        "文创",
+        "博物馆",
+        "知识产权",
+        "传播经济学"
+      ],
+      "sources": [
+        "通识整理"
+      ],
+      "path": "concepts/HeritageLicensingPricingParadox.md",
+      "updated": "2026-12-02",
+      "community": 3,
+      "degree": 3
+    },
+    {
+      "id": "HeroicEpics",
+      "label": "英雄史诗谱系（Heroic Epics）",
+      "type": "concept",
+      "tags": [
+        "文学",
+        "史诗",
+        "多民族文学",
+        "中华文化"
+      ],
+      "sources": [
+        "教材表述"
+      ],
+      "path": "concepts/HeroicEpics.md",
+      "updated": "2026-12-02",
+      "community": 4,
+      "degree": 2
+    },
+    {
       "id": "HotAndCoolMedia",
       "label": "热媒介与冷媒介",
       "type": "concept",
@@ -460,8 +610,8 @@
       "sources": [],
       "path": "concepts/HotAndCoolMedia.md",
       "updated": "2026-10-12",
-      "community": 6,
-      "degree": 6
+      "community": 4,
+      "degree": 7
     },
     {
       "id": "InformationTheoryAndCybernetics",
@@ -475,7 +625,7 @@
       "sources": [],
       "path": "concepts/InformationTheoryAndCybernetics.md",
       "updated": "2026-10-12",
-      "community": 1,
+      "community": 8,
       "degree": 6
     },
     {
@@ -494,7 +644,7 @@
       ],
       "path": "concepts/InternationalCommunication.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 11
     },
     {
@@ -510,7 +660,7 @@
       "sources": [],
       "path": "concepts/JohariWindow.md",
       "updated": "2026-10-20",
-      "community": 4,
+      "community": 6,
       "degree": 5
     },
     {
@@ -525,7 +675,7 @@
       "sources": [],
       "path": "concepts/JupyterNotebook.md",
       "updated": "2026-10-12",
-      "community": 9,
+      "community": 11,
       "degree": 7
     },
     {
@@ -542,7 +692,7 @@
       "sources": [],
       "path": "concepts/KnowledgeEquity.md",
       "updated": "2026-09-15",
-      "community": 3,
+      "community": 5,
       "degree": 3
     },
     {
@@ -560,7 +710,7 @@
       ],
       "path": "concepts/LLMWiki.md",
       "updated": "2026-09-23",
-      "community": 3,
+      "community": 5,
       "degree": 26
     },
     {
@@ -576,7 +726,7 @@
       "sources": [],
       "path": "concepts/LasswellFormula.md",
       "updated": "2026-10-24",
-      "community": 1,
+      "community": 8,
       "degree": 11
     },
     {
@@ -592,7 +742,7 @@
       "sources": [],
       "path": "concepts/LookingGlassSelf.md",
       "updated": "2026-10-20",
-      "community": 4,
+      "community": 6,
       "degree": 4
     },
     {
@@ -610,7 +760,7 @@
       "sources": [],
       "path": "concepts/MCP.md",
       "updated": "2026-09-14",
-      "community": 5,
+      "community": 7,
       "degree": 9
     },
     {
@@ -627,7 +777,7 @@
       "sources": [],
       "path": "concepts/MediaArchaeology.md",
       "updated": "2026-11-12",
-      "community": 6,
+      "community": 4,
       "degree": 5
     },
     {
@@ -645,7 +795,7 @@
       "sources": [],
       "path": "concepts/MediaGeography.md",
       "updated": "2026-11-12",
-      "community": 6,
+      "community": 4,
       "degree": 6
     },
     {
@@ -661,8 +811,8 @@
       "sources": [],
       "path": "concepts/MediumIsTheMessage.md",
       "updated": "2026-10-12",
-      "community": 6,
-      "degree": 9
+      "community": 4,
+      "degree": 10
     },
     {
       "id": "Memory",
@@ -681,7 +831,7 @@
       ],
       "path": "concepts/Memory.md",
       "updated": "2026-09-23",
-      "community": 5,
+      "community": 7,
       "degree": 21
     },
     {
@@ -697,7 +847,7 @@
       "sources": [],
       "path": "concepts/ModelRouting.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 8
     },
     {
@@ -712,8 +862,24 @@
       "sources": [],
       "path": "concepts/ModuleAndPackage.md",
       "updated": "2026-10-21",
-      "community": 9,
+      "community": 11,
       "degree": 6
+    },
+    {
+      "id": "MultiBrandMatrix",
+      "label": "多品牌矩阵",
+      "type": "concept",
+      "tags": [
+        "品牌战略",
+        "广告史",
+        "市场细分",
+        "日化"
+      ],
+      "sources": [],
+      "path": "concepts/MultiBrandMatrix.md",
+      "updated": "2026-12-02",
+      "community": 1,
+      "degree": 2
     },
     {
       "id": "NeedhamQuestion",
@@ -727,7 +893,7 @@
       "sources": [],
       "path": "concepts/NeedhamQuestion.md",
       "updated": "2026-10-24",
-      "community": 9,
+      "community": 8,
       "degree": 6
     },
     {
@@ -760,8 +926,40 @@
       "sources": [],
       "path": "concepts/OpinionLeader.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 7
+    },
+    {
+      "id": "PanMediaPerspective",
+      "label": "泛媒介观（万物皆媒介）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "媒介理论",
+        "麦克卢汉",
+        "媒介环境学派"
+      ],
+      "sources": [],
+      "path": "concepts/PanMediaPerspective.md",
+      "updated": "2026-12-02",
+      "community": 4,
+      "degree": 4
+    },
+    {
+      "id": "ParticipantObservationResearch",
+      "label": "参与式观察调研法",
+      "type": "concept",
+      "tags": [
+        "市场调查",
+        "研究方法",
+        "消费者研究",
+        "广告实务"
+      ],
+      "sources": [],
+      "path": "concepts/ParticipantObservationResearch.md",
+      "updated": "2026-12-02",
+      "community": 9,
+      "degree": 2
     },
     {
       "id": "PersuasionResearch",
@@ -777,7 +975,7 @@
       "sources": [],
       "path": "concepts/PersuasionResearch.md",
       "updated": "2026-09-15",
-      "community": 1,
+      "community": 8,
       "degree": 6
     },
     {
@@ -795,7 +993,7 @@
       ],
       "path": "concepts/ProgressiveDisclosure.md",
       "updated": "2026-10-24",
-      "community": 5,
+      "community": 7,
       "degree": 23
     },
     {
@@ -815,7 +1013,7 @@
       ],
       "path": "concepts/Prompt.md",
       "updated": "2026-09-23",
-      "community": 5,
+      "community": 7,
       "degree": 16
     },
     {
@@ -831,8 +1029,8 @@
       "sources": [],
       "path": "concepts/PseudoEnvironment.md",
       "updated": "2026-09-15",
-      "community": 7,
-      "degree": 17
+      "community": 8,
+      "degree": 18
     },
     {
       "id": "PublicOpinion",
@@ -848,7 +1046,7 @@
       "sources": [],
       "path": "concepts/PublicOpinion.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 19
     },
     {
@@ -867,7 +1065,7 @@
       ],
       "path": "concepts/PumoEra.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 8,
       "degree": 10
     },
     {
@@ -882,7 +1080,7 @@
       "sources": [],
       "path": "concepts/PythonDataType.md",
       "updated": "2026-10-12",
-      "community": 9,
+      "community": 11,
       "degree": 7
     },
     {
@@ -901,7 +1099,7 @@
       ],
       "path": "concepts/RetrievalAugmentedGeneration.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 20
     },
     {
@@ -936,7 +1134,7 @@
       ],
       "path": "concepts/Skill.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 24
     },
     {
@@ -953,7 +1151,7 @@
       "sources": [],
       "path": "concepts/SocialInformationSystem.md",
       "updated": "2026-10-12",
-      "community": 1,
+      "community": 8,
       "degree": 10
     },
     {
@@ -970,7 +1168,7 @@
       "sources": [],
       "path": "concepts/SpiralOfSilence.md",
       "updated": "2026-09-15",
-      "community": 0,
+      "community": 8,
       "degree": 11
     },
     {
@@ -987,7 +1185,7 @@
       "sources": [],
       "path": "concepts/SpiritualIntercourse.md",
       "updated": "2026-09-15",
-      "community": 1,
+      "community": 8,
       "degree": 6
     },
     {
@@ -1002,7 +1200,7 @@
       "sources": [],
       "path": "concepts/Statelessness.md",
       "updated": "2026-09-23",
-      "community": 5,
+      "community": 7,
       "degree": 9
     },
     {
@@ -1018,7 +1216,7 @@
       "sources": [],
       "path": "concepts/Stereotype.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 6
     },
     {
@@ -1033,7 +1231,7 @@
       "sources": [],
       "path": "concepts/SymbolicInteraction.md",
       "updated": "2026-10-12",
-      "community": 4,
+      "community": 6,
       "degree": 6
     },
     {
@@ -1052,7 +1250,7 @@
       ],
       "path": "concepts/Token.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 12
     },
     {
@@ -1072,8 +1270,24 @@
       ],
       "path": "concepts/ToolUse.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 16
+    },
+    {
+      "id": "TraditionalModernAdvertisingDivide",
+      "label": "传统广告与现代广告的分水岭",
+      "type": "concept",
+      "tags": [
+        "广告史",
+        "广告理论",
+        "供需关系",
+        "消费者"
+      ],
+      "sources": [],
+      "path": "concepts/TraditionalModernAdvertisingDivide.md",
+      "updated": "2026-12-02",
+      "community": 9,
+      "degree": 3
     },
     {
       "id": "TwoStepFlow",
@@ -1089,7 +1303,7 @@
       "sources": [],
       "path": "concepts/TwoStepFlow.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 10
     },
     {
@@ -1106,7 +1320,7 @@
       "sources": [],
       "path": "concepts/TypesOfCommunication.md",
       "updated": "2026-09-15",
-      "community": 1,
+      "community": 8,
       "degree": 18
     },
     {
@@ -1122,7 +1336,7 @@
       "sources": [],
       "path": "concepts/UsesAndGratifications.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 5
     },
     {
@@ -1140,7 +1354,7 @@
       ],
       "path": "concepts/VectorDatabase.md",
       "updated": "2026-09-13",
-      "community": 8,
+      "community": 10,
       "degree": 9
     },
     {
@@ -1157,8 +1371,8 @@
       "sources": [],
       "path": "concepts/WesternPseudohistory.md",
       "updated": "2026-10-23",
-      "community": 9,
-      "degree": 5
+      "community": 8,
+      "degree": 7
     },
     {
       "id": "WithStatement",
@@ -1173,7 +1387,7 @@
       "sources": [],
       "path": "concepts/WithStatement.md",
       "updated": "2026-10-21",
-      "community": 9,
+      "community": 11,
       "degree": 4
     },
     {
@@ -1190,7 +1404,7 @@
       ],
       "path": "concepts/Workflow.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 14
     },
     {
@@ -1208,7 +1422,7 @@
       ],
       "path": "entities/AndrejKarpathy.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 7
     },
     {
@@ -1227,7 +1441,7 @@
       ],
       "path": "entities/Anthropic.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 17
     },
     {
@@ -1249,7 +1463,7 @@
       ],
       "path": "entities/ConceptLearner.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 16
     },
     {
@@ -1282,7 +1496,7 @@
       "sources": [],
       "path": "entities/HaroldLasswell.md",
       "updated": "2026-10-24",
-      "community": 1,
+      "community": 8,
       "degree": 10
     },
     {
@@ -1300,7 +1514,7 @@
       ],
       "path": "entities/LlmWikiAgent.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 8
     },
     {
@@ -1318,7 +1532,7 @@
       ],
       "path": "entities/OpenAI.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 15
     },
     {
@@ -1335,7 +1549,7 @@
       ],
       "path": "entities/Pinecone.md",
       "updated": "2026-09-13",
-      "community": 8,
+      "community": 10,
       "degree": 5
     },
     {
@@ -1352,7 +1566,7 @@
       ],
       "path": "entities/WorkBuddy.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 13
     },
     {
@@ -1366,7 +1580,7 @@
       "sources": [],
       "path": "health-report.md",
       "updated": "2026-11-12",
-      "community": 10,
+      "community": 12,
       "degree": 0
     },
     {
@@ -1379,8 +1593,8 @@
       ],
       "sources": [],
       "path": "index.md",
-      "updated": "2026-10-24",
-      "community": 5,
+      "updated": "2026-12-02",
+      "community": 7,
       "degree": 1
     },
     {
@@ -1394,7 +1608,7 @@
       "sources": [],
       "path": "lint-report.md",
       "updated": "2026-11-12",
-      "community": 11,
+      "community": 13,
       "degree": 0
     },
     {
@@ -1407,7 +1621,7 @@
       ],
       "sources": [],
       "path": "log.md",
-      "updated": "2026-09-13",
+      "updated": "2026-12-02",
       "community": 2,
       "degree": 55
     },
@@ -1432,9 +1646,9 @@
         "pumo-era"
       ],
       "path": "overview.md",
-      "updated": "2026-10-24",
-      "community": 9,
-      "degree": 73
+      "updated": "2026-12-02",
+      "community": 11,
+      "degree": 87
     },
     {
       "id": "agent",
@@ -1450,7 +1664,7 @@
       ],
       "path": "sources/agent.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 13
     },
     {
@@ -1467,7 +1681,7 @@
       ],
       "path": "sources/concept-relationship.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 10
     },
     {
@@ -1485,7 +1699,7 @@
       ],
       "path": "sources/karpathy-llm-wiki-gist.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 10
     },
     {
@@ -1502,7 +1716,7 @@
       ],
       "path": "sources/llm-context.md",
       "updated": "2026-09-15",
-      "community": 5,
+      "community": 7,
       "degree": 13
     },
     {
@@ -1519,7 +1733,7 @@
       ],
       "path": "sources/llm-wiki-learning-material.md",
       "updated": "2026-09-14",
-      "community": 3,
+      "community": 5,
       "degree": 10
     },
     {
@@ -1537,7 +1751,7 @@
       ],
       "path": "sources/llm-wiki-pattern.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 10
     },
     {
@@ -1555,7 +1769,7 @@
       ],
       "path": "sources/pumo-era.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 8,
       "degree": 6
     },
     {
@@ -1572,7 +1786,7 @@
       ],
       "path": "sources/skill.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 9
     },
     {
@@ -1590,7 +1804,7 @@
       ],
       "path": "sources/vector-database.md",
       "updated": "2026-09-13",
-      "community": 8,
+      "community": 10,
       "degree": 6
     },
     {
@@ -1612,7 +1826,7 @@
       ],
       "path": "syntheses/agent-context-skill-relationship.md",
       "updated": "2026-09-13",
-      "community": 5,
+      "community": 7,
       "degree": 22
     },
     {
@@ -1629,7 +1843,7 @@
       "sources": [],
       "path": "syntheses/communication-studies-founding-figures.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 8,
       "degree": 13
     },
     {
@@ -1649,11 +1863,35 @@
       ],
       "path": "syntheses/why-compile-not-retrieve.md",
       "updated": "2026-09-13",
-      "community": 3,
+      "community": 5,
       "degree": 9
     }
   ],
   "edges": [
+    {
+      "source": "AdvertisingAgencySystem",
+      "target": "BargainingPower",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AdvertisingDreamMaking",
+      "target": "TraditionalModernAdvertisingDivide",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AdvertisingDreamMaking",
+      "target": "CultureIndustry",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AdvertisingDreamMaking",
+      "target": "HeritageLicensingPricingParadox",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
     {
       "source": "AgendaSetting",
       "target": "PseudoEnvironment",
@@ -1877,6 +2115,18 @@
       "confidence": 1.0
     },
     {
+      "source": "BiasOfCommunication",
+      "target": "HeroicEpics",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CentralKitchenContentModel",
+      "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "ClassAndObject",
       "target": "PythonDataType",
       "kind": "EXTRACTED",
@@ -2075,6 +2325,24 @@
       "confidence": 1.0
     },
     {
+      "source": "ConsumerNationalismGuohuoAds",
+      "target": "CultureIndustry",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "ConsumerNationalismGuohuoAds",
+      "target": "WesternPseudohistory",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "ConsumerNationalismGuohuoAds",
+      "target": "PseudoEnvironment",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "Context",
       "target": "Token",
       "kind": "EXTRACTED",
@@ -2203,6 +2471,18 @@
     {
       "source": "ContextManagement",
       "target": "llm-context",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CorporateIdentitySystem",
+      "target": "BrandAdvertisingVsProductAdvertising",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CorporateIdentitySystem",
+      "target": "MultiBrandMatrix",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2735,6 +3015,12 @@
       "confidence": 1.0
     },
     {
+      "source": "MediumIsTheMessage",
+      "target": "PanMediaPerspective",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "Memory",
       "target": "agent",
       "kind": "EXTRACTED",
@@ -2911,6 +3197,24 @@
     {
       "source": "OpinionLeader",
       "target": "TypesOfCommunication",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "PanMediaPerspective",
+      "target": "HotAndCoolMedia",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "PanMediaPerspective",
+      "target": "BiasOfCommunication",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "ParticipantObservationResearch",
+      "target": "TraditionalModernAdvertisingDivide",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3445,6 +3749,12 @@
     {
       "source": "WesternPseudohistory",
       "target": "PublicOpinion",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "WesternPseudohistory",
+      "target": "AnachronisticBackfill",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -4422,13 +4732,97 @@
     },
     {
       "source": "overview",
-      "target": "agent-context-skill-relationship",
+      "target": "TraditionalModernAdvertisingDivide",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "BrandAdvertisingVsProductAdvertising",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "MultiBrandMatrix",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "AdvertisingAgencySystem",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "AdvertisingDreamMaking",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "CorporateIdentitySystem",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "AnachronisticBackfill",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "HeritageLicensingPricingParadox",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "ConsumerNationalismGuohuoAds",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "PanMediaPerspective",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "CentralKitchenContentModel",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "HeroicEpics",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "ParticipantObservationResearch",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "CultureIndustry",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
     {
       "source": "overview",
       "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "overview",
+      "target": "agent-context-skill-relationship",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -4797,6 +5191,13 @@
       "target": "llm-wiki-pattern",
       "kind": "EXTRACTED",
       "confidence": 1.0
+    },
+    {
+      "source": "AnachronisticBackfill",
+      "target": "HeritageLicensingPricingParadox",
+      "kind": "INFERRED",
+      "confidence": 1.0,
+      "reason": "共享来源 ['通识整理']"
     },
     {
       "source": "Memory",
