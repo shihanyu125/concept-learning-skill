@@ -3,7 +3,7 @@ title: "Overview — 跨来源综述"
 type: synthesis
 tags: [meta, overview, synthesis]
 sources: [agent, llm-context, skill, vector-database, concept-relationship, llm-wiki-pattern, llm-wiki-learning-material, karpathy-llm-wiki-gist, pumo-era]
-last_updated: 2026-10-24
+last_updated: 2026-12-02
 ---
 
 # Overview — 跨来源综述
@@ -133,6 +133,8 @@ last_updated: 2026-10-24
     - 第一条：[[Workflow]] 与 [[Agent]] 的对照已经很完整，但**缺一个可操作的判定流程**（拿到一个产品怎么逐步判断）→ **仍未收口**。
 
 ## 修订记录
+
+- **2026-12-02** **页级扩展：新增 13 概念页**（审核上云），概念页 70 → **83**。四个主题群入网：①广告理论与行业史六页——[[TraditionalModernAdvertisingDivide]]（供需翻转）、[[BrandAdvertisingVsProductAdvertising]]（品牌 vs 产品广告）、[[MultiBrandMatrix]]（多品牌矩阵）、[[AdvertisingAgencySystem]]（代理制）、[[AdvertisingDreamMaking]]（造梦功能）、[[CorporateIdentitySystem]]（CI 三层识别）；②文化研究与传播三页——[[AnachronisticBackfill]]（当代概念回填古代）、[[HeritageLicensingPricingParadox]]（文化授权定价悖论）、[[ConsumerNationalismGuohuoAds]]（消费民族主义与国货广告）；③媒介与内容生产两页——[[PanMediaPerspective]]（泛媒介观）、[[CentralKitchenContentModel]]（中央厨房模式）；④文学与调研各一页——[[HeroicEpics]]（英雄史诗谱系）、[[ParticipantObservationResearch]]（参与式观察）。多页与既有 [[WesternPseudohistory]]、[[CultureIndustry]]、[[MediumIsTheMessage]]、[[Gatekeeping]] 建立交叉引用；广告史与设计线尚有若干下游概念（注意力经济、消费者购买动机等）在审核池排队，其页内双链暂标「待建页」。
 
 - **2026-09-13** 首次成稿。摄取 7 份来源，建立 8 个概念页、6 个实体页、2 个综合页。
 - **2026-09-13** 从 `raw/agent.html` 重新摄取 Agent 资料（内容与首次摄取一致，来源层改到 `raw/`）。补建概念页 [[ToolUse]]、[[Memory]]，概念页增至 10 个。

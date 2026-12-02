@@ -3,7 +3,7 @@ title: "Wiki Index"
 type: synthesis
 tags: [meta, index]
 sources: []
-last_updated: 2026-10-24
+last_updated: 2026-12-02
 ---
 
 # Wiki Index
@@ -111,6 +111,19 @@ last_updated: 2026-10-24
 - [WesternPseudohistory（西方伪史论）](concepts/WesternPseudohistory.md) — 一类主张"西方古典文明系伪造"的叙事；与疑古、辨伪的分界在可证伪性与证据完整性
 - [MediaArchaeology（媒介考古学）](concepts/MediaArchaeology.md) — 把媒介当装置、专挖死媒介：问"这台机器让什么成为可能"，不问"它表达了什么"
 - [MediaGeography（媒介地理学）](concepts/MediaGeography.md) — 媒介与空间、地方互相生成；邵培仁五要素 + Adams 四象限；别与"媒介地质学"混
+- [AnachronisticBackfill（当代概念回填古代）](concepts/AnachronisticBackfill.md) — 把今天的观念塞进古代叙事当"古人也这么想"；判断入手点是埋藏过程，不是画面感人程度
+- [HeritageLicensingPricingParadox（文化授权定价悖论）](concepts/HeritageLicensingPricingParadox.md) — 文创的传播目标（越广越好）与商业逻辑（稀缺才贵）天然打架；卖的是情怀，情怀定价靠稀缺
+- [HeroicEpics（英雄史诗谱系）](concepts/HeroicEpics.md) — 藏蒙柯三大史诗与《吉尔伽美什》一头一尾撑起史诗坐标系；中华文学是多民族交融的整体
+- [ConsumerNationalismGuohuoAds（消费民族主义与国货广告）](concepts/ConsumerNationalismGuohuoAds.md) — 把"买什么"说成"爱不爱国"：近代广告最持久的修辞；爱国动员与商业算计常是同一句话
+- [PanMediaPerspective（泛媒介观）](concepts/PanMediaPerspective.md) — 凡是延伸、转换、重塑了人的某种能力或经验的东西都算媒介；照明没有内容却重塑了作息与城市
+- [CentralKitchenContentModel（中央厨房模式）](concepts/CentralKitchenContentModel.md) — 一次采集、多种生成、多端分发；集约化提效，也把选题多样性押在同一个入口上
+- [TraditionalModernAdvertisingDivide（传统广告与现代广告的分水岭）](concepts/TraditionalModernAdvertisingDivide.md) — "我有啥"vs"你要啥"：分水岭不是创意水平，是供需关系的翻转
+- [ParticipantObservationResearch（参与式观察调研法）](concepts/ParticipantObservationResearch.md) — 有质量的调查是进入使用现场：同吃同住、蹲点、亲自用；问卷只能问出对方"知道并且愿意说"的
+- [MultiBrandMatrix（多品牌矩阵）](concepts/MultiBrandMatrix.md) — 东边不亮西边亮：多品牌全价段罩住市场；增长期用矩阵抢地盘，收缩期砍矩阵保利润
+- [AdvertisingAgencySystem（广告代理制）](concepts/AdvertisingAgencySystem.md) — 卡在广告主与媒体之间的制度化中间商：服务费＋媒体让渡的固定比例代理费；代理的对象是版面和时段
+- [BrandAdvertisingVsProductAdvertising（品牌广告与产品广告）](concepts/BrandAdvertisingVsProductAdvertising.md) — 卖"记住这个名字"还是"记住这个卖点"；评估标准取决于买的是当期销量还是长期认知资产
+- [AdvertisingDreamMaking（广告的造梦功能）](concepts/AdvertisingDreamMaking.md) — 把匮乏年代的欲望对象拍给你看；今天失效不是广告人变笨，是匮乏没了、情绪转向断舍离
+- [CorporateIdentitySystem（CI 企业形象识别）](concepts/CorporateIdentitySystem.md) — 理念/行为/视觉三层打包的识别系统：MI 是灵魂、BI 是手脚、VI 是脸面；商标是名字，CI 是人设
 
 ## Syntheses
 

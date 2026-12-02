@@ -3,7 +3,7 @@ title: "Wiki Log"
 type: synthesis
 tags: [meta, log]
 sources: []
-last_updated: 2026-09-13
+last_updated: 2026-12-02
 ---
 
 # Wiki Log
@@ -1732,6 +1732,14 @@ last_updated: 2026-09-13
 
 - **来源层**：`raw/` 共 11 项，其中与 `learning-materials/` 同名的 7 份逐个比对 md5 全部一致，无新增资料；未摄取、未建页、未改 `overview.md`。
 - **已知历史遗留（只报告不修改）**：`raw/README.md` 两处失真（llm-wiki.html 的 md5 记录过期、"副本"段计数 6/7 不一致）、`pumo.html` 成品无 `raw/` 副本，以及一份自制教学演示成品在学习材料区暂无 `raw/` 原件——是否入库待用户授权，维持挂起。
+
+## [2026-12-02] ingest | 13 个概念页审核上云（22:30 轮次）
+
+- **来源**：审核表 13 条「已通过」（11-25 批 3 条 + 11-28~11-30 批 4 条 + 12-01 批 6 条），逐条直查核验状态字段后落地。
+- **新增概念页 13**：AnachronisticBackfill、HeritageLicensingPricingParadox、HeroicEpics、ConsumerNationalismGuohuoAds、PanMediaPerspective、CentralKitchenContentModel、TraditionalModernAdvertisingDivide、ParticipantObservationResearch、MultiBrandMatrix、AdvertisingAgencySystem、BrandAdvertisingVsProductAdvertising、AdvertisingDreamMaking、CorporateIdentitySystem（草稿池 → wiki/concepts，last_updated 统一 2026-12-02）。
+- **index.md**：Concepts 段补 13 行目录。
+- **入链**：新增 13 页均被既有页或彼此引用——WesternPseudohistory、CultureIndustry、MediumIsTheMessage、Gatekeeping 四页补入链；其余入链目标（AttentionEconomy、ConsumerSociety、MediaBroker、Sinosphere、BrandRequiresAbundance、BrandValueConcept、EthnographicAnalogy、QuestionnaireRedundancyItems 等）尚在草稿池，新页内对应双链已改纯文本并标注「待建页」，待其上云时回补。
+- 同日 22:30 轮次另入池 15 条新概念草稿（广告语系列 + 海报设计系列 + 伪考古识别系列 + AI 协作系列），详见 concept-inbox 与审核表。
 
 ## [2026-11-30] lint | 例行内容体检（23:19 轮次）
 
