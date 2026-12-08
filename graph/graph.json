@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-02",
+  "built_at": "2026-12-08",
   "builder": "tools/build_graph.py",
   "method": {
     "pass1": "确定性解析 [[双链]] → EXTRACTED",
@@ -7,13 +7,29 @@
     "clustering": "Louvain 第一层（贪心模块度优化，纯标准库实现）"
   },
   "stats": {
-    "nodes": 109,
-    "edges": 569,
-    "extracted": 554,
+    "nodes": 129,
+    "edges": 626,
+    "extracted": 611,
     "inferred": 15,
-    "communities": 14
+    "communities": 17
   },
   "nodes": [
+    {
+      "id": "AIKnowledgeDistillation",
+      "label": "AI 大模型知识蒸馏",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "智能传播",
+        "前沿理论",
+        "知识流动"
+      ],
+      "sources": [],
+      "path": "concepts/AIKnowledgeDistillation.md",
+      "updated": "2026-12-08",
+      "community": 8,
+      "degree": 3
+    },
     {
       "id": "AdvertisingAgencySystem",
       "label": "广告代理制",
@@ -43,7 +59,7 @@
       "sources": [],
       "path": "concepts/AdvertisingDreamMaking.md",
       "updated": "2026-12-02",
-      "community": 9,
+      "community": 12,
       "degree": 4
     },
     {
@@ -60,8 +76,8 @@
       "sources": [],
       "path": "concepts/AgendaSetting.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 6
+      "community": 11,
+      "degree": 7
     },
     {
       "id": "Agent",
@@ -80,7 +96,7 @@
       ],
       "path": "concepts/Agent.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 28
     },
     {
@@ -96,8 +112,8 @@
       "sources": [],
       "path": "concepts/AllportRumorFormula.md",
       "updated": "2026-10-19",
-      "community": 2,
-      "degree": 7
+      "community": 8,
+      "degree": 9
     },
     {
       "id": "AnachronisticBackfill",
@@ -114,7 +130,7 @@
       ],
       "path": "concepts/AnachronisticBackfill.md",
       "updated": "2026-12-02",
-      "community": 3,
+      "community": 2,
       "degree": 3
     },
     {
@@ -130,7 +146,7 @@
       "sources": [],
       "path": "concepts/Anonymity.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 9
     },
     {
@@ -146,7 +162,7 @@
       "sources": [],
       "path": "concepts/AschConformityExperiment.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 7
     },
     {
@@ -162,7 +178,7 @@
       "sources": [],
       "path": "concepts/Automation.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 7
     },
     {
@@ -195,8 +211,8 @@
       "sources": [],
       "path": "concepts/BiasOfCommunication.md",
       "updated": "2026-09-15",
-      "community": 4,
-      "degree": 8
+      "community": 3,
+      "degree": 9
     },
     {
       "id": "BrandAdvertisingVsProductAdvertising",
@@ -227,8 +243,8 @@
       "sources": [],
       "path": "concepts/CentralKitchenContentModel.md",
       "updated": "2026-12-02",
-      "community": 11,
-      "degree": 2
+      "community": 7,
+      "degree": 3
     },
     {
       "id": "ClassAndObject",
@@ -242,8 +258,24 @@
       "sources": [],
       "path": "concepts/ClassAndObject.md",
       "updated": "2026-10-24",
-      "community": 11,
+      "community": 13,
       "degree": 7
+    },
+    {
+      "id": "CognitiveBlending",
+      "label": "认知混合",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "新闻学",
+        "前沿理论",
+        "认知"
+      ],
+      "sources": [],
+      "path": "concepts/CognitiveBlending.md",
+      "updated": "2026-12-08",
+      "community": 4,
+      "degree": 4
     },
     {
       "id": "CollectiveBehavior",
@@ -258,8 +290,8 @@
       "sources": [],
       "path": "concepts/CollectiveBehavior.md",
       "updated": "2026-10-19",
-      "community": 2,
-      "degree": 15
+      "community": 8,
+      "degree": 16
     },
     {
       "id": "CommonMeaningSpace",
@@ -275,8 +307,24 @@
       "sources": [],
       "path": "concepts/CommonMeaningSpace.md",
       "updated": "2026-10-12",
-      "community": 6,
+      "community": 10,
       "degree": 11
+    },
+    {
+      "id": "CommunicationAsScene",
+      "label": "作为场景的沟通（场景化转向）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "综述",
+        "场景"
+      ],
+      "sources": [],
+      "path": "concepts/CommunicationAsScene.md",
+      "updated": "2026-12-08",
+      "community": 3,
+      "degree": 4
     },
     {
       "id": "CommunicationStudies",
@@ -290,7 +338,7 @@
       "sources": [],
       "path": "concepts/CommunicationStudies.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 10,
       "degree": 14
     },
     {
@@ -306,7 +354,7 @@
       "sources": [],
       "path": "concepts/ConceptAsTool.md",
       "updated": "2026-10-21",
-      "community": 11,
+      "community": 1,
       "degree": 3
     },
     {
@@ -322,7 +370,7 @@
       "sources": [],
       "path": "concepts/Conformity.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 9
     },
     {
@@ -338,7 +386,7 @@
       "sources": [],
       "path": "concepts/ConsumerNationalismGuohuoAds.md",
       "updated": "2026-12-02",
-      "community": 8,
+      "community": 11,
       "degree": 4
     },
     {
@@ -359,8 +407,8 @@
       ],
       "path": "concepts/Context.md",
       "updated": "2026-09-13",
-      "community": 7,
-      "degree": 30
+      "community": 6,
+      "degree": 31
     },
     {
       "id": "ContextManagement",
@@ -379,7 +427,7 @@
       ],
       "path": "concepts/ContextManagement.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 17
     },
     {
@@ -411,7 +459,7 @@
       "sources": [],
       "path": "concepts/CrisisPRGoldenHours.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 7
     },
     {
@@ -427,7 +475,7 @@
       "sources": [],
       "path": "concepts/CrowdPsychology.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 9
     },
     {
@@ -444,7 +492,7 @@
       "sources": [],
       "path": "concepts/CultivationTheory.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 3,
       "degree": 5
     },
     {
@@ -461,8 +509,24 @@
       "sources": [],
       "path": "concepts/CultureIndustry.md",
       "updated": "2026-09-15",
-      "community": 6,
+      "community": 10,
       "degree": 6
+    },
+    {
+      "id": "DigitalTwin",
+      "label": "数字孪生（操作性本体）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "数字孪生",
+        "媒介技术"
+      ],
+      "sources": [],
+      "path": "concepts/DigitalTwin.md",
+      "updated": "2026-12-08",
+      "community": 3,
+      "degree": 3
     },
     {
       "id": "EncodingDecoding",
@@ -478,8 +542,8 @@
       "sources": [],
       "path": "concepts/EncodingDecoding.md",
       "updated": "2026-09-15",
-      "community": 6,
-      "degree": 7
+      "community": 10,
+      "degree": 8
     },
     {
       "id": "Gatekeeping",
@@ -494,8 +558,40 @@
       "sources": [],
       "path": "concepts/Gatekeeping.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 10
+      "community": 11,
+      "degree": 13
+    },
+    {
+      "id": "GenerousEpistemology",
+      "label": "慷慨认识论（民粹主义知识生产）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "认识论",
+        "虚假信息"
+      ],
+      "sources": [],
+      "path": "concepts/GenerousEpistemology.md",
+      "updated": "2026-12-08",
+      "community": 11,
+      "degree": 4
+    },
+    {
+      "id": "GlobalCommons",
+      "label": "全球共通（Global Commons）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "国际传播",
+        "前沿理论",
+        "全球治理"
+      ],
+      "sources": [],
+      "path": "concepts/GlobalCommons.md",
+      "updated": "2026-12-08",
+      "community": 3,
+      "degree": 3
     },
     {
       "id": "GoldenAgeOfCommunication",
@@ -510,7 +606,7 @@
       "sources": [],
       "path": "concepts/GoldenAgeOfCommunication.md",
       "updated": "2026-10-12",
-      "community": 8,
+      "community": 10,
       "degree": 14
     },
     {
@@ -526,7 +622,7 @@
       "sources": [],
       "path": "concepts/GroupImitation.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 9
     },
     {
@@ -542,7 +638,7 @@
       "sources": [],
       "path": "concepts/GroupPressureAndInformationPressure.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 9
     },
     {
@@ -558,8 +654,24 @@
       "sources": [],
       "path": "concepts/GroupSuggestion.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 8
+    },
+    {
+      "id": "GroupTheoryOfPoliticalCommunication",
+      "label": "政治传播的群体理论",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "政治传播",
+        "群体理论",
+        "前沿理论"
+      ],
+      "sources": [],
+      "path": "concepts/GroupTheoryOfPoliticalCommunication.md",
+      "updated": "2026-12-08",
+      "community": 8,
+      "degree": 2
     },
     {
       "id": "HeritageLicensingPricingParadox",
@@ -576,7 +688,7 @@
       ],
       "path": "concepts/HeritageLicensingPricingParadox.md",
       "updated": "2026-12-02",
-      "community": 3,
+      "community": 2,
       "degree": 3
     },
     {
@@ -594,7 +706,7 @@
       ],
       "path": "concepts/HeroicEpics.md",
       "updated": "2026-12-02",
-      "community": 4,
+      "community": 3,
       "degree": 2
     },
     {
@@ -610,8 +722,24 @@
       "sources": [],
       "path": "concepts/HotAndCoolMedia.md",
       "updated": "2026-10-12",
+      "community": 3,
+      "degree": 8
+    },
+    {
+      "id": "HumanMachineSymbiosis",
+      "label": "人机（人技）共生",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "智能传播",
+        "前沿理论",
+        "人机关系"
+      ],
+      "sources": [],
+      "path": "concepts/HumanMachineSymbiosis.md",
+      "updated": "2026-12-08",
       "community": 4,
-      "degree": 7
+      "degree": 6
     },
     {
       "id": "InformationTheoryAndCybernetics",
@@ -625,7 +753,7 @@
       "sources": [],
       "path": "concepts/InformationTheoryAndCybernetics.md",
       "updated": "2026-10-12",
-      "community": 8,
+      "community": 10,
       "degree": 6
     },
     {
@@ -644,8 +772,8 @@
       ],
       "path": "concepts/InternationalCommunication.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 11
+      "community": 3,
+      "degree": 12
     },
     {
       "id": "JohariWindow",
@@ -660,7 +788,7 @@
       "sources": [],
       "path": "concepts/JohariWindow.md",
       "updated": "2026-10-20",
-      "community": 6,
+      "community": 10,
       "degree": 5
     },
     {
@@ -675,7 +803,7 @@
       "sources": [],
       "path": "concepts/JupyterNotebook.md",
       "updated": "2026-10-12",
-      "community": 11,
+      "community": 13,
       "degree": 7
     },
     {
@@ -693,7 +821,7 @@
       "path": "concepts/KnowledgeEquity.md",
       "updated": "2026-09-15",
       "community": 5,
-      "degree": 3
+      "degree": 6
     },
     {
       "id": "LLMWiki",
@@ -726,8 +854,8 @@
       "sources": [],
       "path": "concepts/LasswellFormula.md",
       "updated": "2026-10-24",
-      "community": 8,
-      "degree": 11
+      "community": 10,
+      "degree": 12
     },
     {
       "id": "LookingGlassSelf",
@@ -742,8 +870,8 @@
       "sources": [],
       "path": "concepts/LookingGlassSelf.md",
       "updated": "2026-10-20",
-      "community": 6,
-      "degree": 4
+      "community": 9,
+      "degree": 6
     },
     {
       "id": "MCP",
@@ -760,8 +888,40 @@
       "sources": [],
       "path": "concepts/MCP.md",
       "updated": "2026-09-14",
-      "community": 7,
+      "community": 6,
       "degree": 9
+    },
+    {
+      "id": "MachineSocialCapital",
+      "label": "机器社会资本",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "智能传播",
+        "社会资本"
+      ],
+      "sources": [],
+      "path": "concepts/MachineSocialCapital.md",
+      "updated": "2026-12-08",
+      "community": 10,
+      "degree": 4
+    },
+    {
+      "id": "MatterStatesIntimacy",
+      "label": "气态／液态／固态亲密",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "人机传播",
+        "前沿理论",
+        "亲密关系"
+      ],
+      "sources": [],
+      "path": "concepts/MatterStatesIntimacy.md",
+      "updated": "2026-12-08",
+      "community": 9,
+      "degree": 3
     },
     {
       "id": "MediaArchaeology",
@@ -777,6 +937,22 @@
       "sources": [],
       "path": "concepts/MediaArchaeology.md",
       "updated": "2026-11-12",
+      "community": 3,
+      "degree": 5
+    },
+    {
+      "id": "MediaAsCognition",
+      "label": "媒介即认知（认知代理）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "认知传播",
+        "前沿理论",
+        "智能传播"
+      ],
+      "sources": [],
+      "path": "concepts/MediaAsCognition.md",
+      "updated": "2026-12-08",
       "community": 4,
       "degree": 5
     },
@@ -795,8 +971,40 @@
       "sources": [],
       "path": "concepts/MediaGeography.md",
       "updated": "2026-11-12",
-      "community": 4,
+      "community": 3,
       "degree": 6
+    },
+    {
+      "id": "MediaInfrastructuralization",
+      "label": "媒介基础设施化（基础设施转向）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "基础设施",
+        "物质性"
+      ],
+      "sources": [],
+      "path": "concepts/MediaInfrastructuralization.md",
+      "updated": "2026-12-08",
+      "community": 3,
+      "degree": 6
+    },
+    {
+      "id": "MediatedAuthenticity",
+      "label": "介态真实",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "人机传播",
+        "前沿理论",
+        "中文原创概念"
+      ],
+      "sources": [],
+      "path": "concepts/MediatedAuthenticity.md",
+      "updated": "2026-12-08",
+      "community": 9,
+      "degree": 5
     },
     {
       "id": "MediumIsTheMessage",
@@ -811,8 +1019,24 @@
       "sources": [],
       "path": "concepts/MediumIsTheMessage.md",
       "updated": "2026-10-12",
-      "community": 4,
-      "degree": 10
+      "community": 3,
+      "degree": 14
+    },
+    {
+      "id": "MemorableMessages",
+      "label": "难忘信息理论",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "前沿理论",
+        "人际传播",
+        "身份建构"
+      ],
+      "sources": [],
+      "path": "concepts/MemorableMessages.md",
+      "updated": "2026-12-08",
+      "community": 9,
+      "degree": 4
     },
     {
       "id": "Memory",
@@ -831,8 +1055,8 @@
       ],
       "path": "concepts/Memory.md",
       "updated": "2026-09-23",
-      "community": 7,
-      "degree": 21
+      "community": 6,
+      "degree": 23
     },
     {
       "id": "ModelRouting",
@@ -847,7 +1071,7 @@
       "sources": [],
       "path": "concepts/ModelRouting.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 8
     },
     {
@@ -862,7 +1086,7 @@
       "sources": [],
       "path": "concepts/ModuleAndPackage.md",
       "updated": "2026-10-21",
-      "community": 11,
+      "community": 13,
       "degree": 6
     },
     {
@@ -893,8 +1117,40 @@
       "sources": [],
       "path": "concepts/NeedhamQuestion.md",
       "updated": "2026-10-24",
-      "community": 8,
+      "community": 11,
       "degree": 6
+    },
+    {
+      "id": "NegotiatedDigitalFeedback",
+      "label": "协商式数字反哺",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "代际传播",
+        "前沿理论",
+        "家庭传播"
+      ],
+      "sources": [],
+      "path": "concepts/NegotiatedDigitalFeedback.md",
+      "updated": "2026-12-08",
+      "community": 9,
+      "degree": 2
+    },
+    {
+      "id": "NewsNarrativeMovement",
+      "label": "新闻叙事运动",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "新闻学",
+        "前沿理论",
+        "叙事"
+      ],
+      "sources": [],
+      "path": "concepts/NewsNarrativeMovement.md",
+      "updated": "2026-12-08",
+      "community": 7,
+      "degree": 2
     },
     {
       "id": "OnlineGathering",
@@ -909,7 +1165,7 @@
       "sources": [],
       "path": "concepts/OnlineGathering.md",
       "updated": "2026-10-19",
-      "community": 2,
+      "community": 8,
       "degree": 6
     },
     {
@@ -926,8 +1182,8 @@
       "sources": [],
       "path": "concepts/OpinionLeader.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 7
+      "community": 11,
+      "degree": 8
     },
     {
       "id": "PanMediaPerspective",
@@ -942,8 +1198,8 @@
       "sources": [],
       "path": "concepts/PanMediaPerspective.md",
       "updated": "2026-12-02",
-      "community": 4,
-      "degree": 4
+      "community": 3,
+      "degree": 5
     },
     {
       "id": "ParticipantObservationResearch",
@@ -958,7 +1214,7 @@
       "sources": [],
       "path": "concepts/ParticipantObservationResearch.md",
       "updated": "2026-12-02",
-      "community": 9,
+      "community": 12,
       "degree": 2
     },
     {
@@ -975,7 +1231,7 @@
       "sources": [],
       "path": "concepts/PersuasionResearch.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 10,
       "degree": 6
     },
     {
@@ -993,7 +1249,7 @@
       ],
       "path": "concepts/ProgressiveDisclosure.md",
       "updated": "2026-10-24",
-      "community": 7,
+      "community": 6,
       "degree": 23
     },
     {
@@ -1013,7 +1269,7 @@
       ],
       "path": "concepts/Prompt.md",
       "updated": "2026-09-23",
-      "community": 7,
+      "community": 6,
       "degree": 16
     },
     {
@@ -1029,8 +1285,8 @@
       "sources": [],
       "path": "concepts/PseudoEnvironment.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 18
+      "community": 11,
+      "degree": 19
     },
     {
       "id": "PublicOpinion",
@@ -1046,7 +1302,7 @@
       "sources": [],
       "path": "concepts/PublicOpinion.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 11,
       "degree": 19
     },
     {
@@ -1065,7 +1321,7 @@
       ],
       "path": "concepts/PumoEra.md",
       "updated": "2026-09-13",
-      "community": 8,
+      "community": 11,
       "degree": 10
     },
     {
@@ -1080,7 +1336,7 @@
       "sources": [],
       "path": "concepts/PythonDataType.md",
       "updated": "2026-10-12",
-      "community": 11,
+      "community": 13,
       "degree": 7
     },
     {
@@ -1115,8 +1371,24 @@
       "sources": [],
       "path": "concepts/Rumor.md",
       "updated": "2026-10-19",
-      "community": 2,
-      "degree": 11
+      "community": 8,
+      "degree": 12
+    },
+    {
+      "id": "SelfInteractionAI",
+      "label": "自我互动论（生成式 AI 时代）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "人机传播",
+        "前沿理论",
+        "自我"
+      ],
+      "sources": [],
+      "path": "concepts/SelfInteractionAI.md",
+      "updated": "2026-12-08",
+      "community": 9,
+      "degree": 3
     },
     {
       "id": "Skill",
@@ -1134,7 +1406,7 @@
       ],
       "path": "concepts/Skill.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 24
     },
     {
@@ -1151,8 +1423,8 @@
       "sources": [],
       "path": "concepts/SocialInformationSystem.md",
       "updated": "2026-10-12",
-      "community": 8,
-      "degree": 10
+      "community": 10,
+      "degree": 11
     },
     {
       "id": "SpiralOfSilence",
@@ -1169,7 +1441,7 @@
       "path": "concepts/SpiralOfSilence.md",
       "updated": "2026-09-15",
       "community": 8,
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "SpiritualIntercourse",
@@ -1185,8 +1457,24 @@
       "sources": [],
       "path": "concepts/SpiritualIntercourse.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 10,
       "degree": 6
+    },
+    {
+      "id": "StackingAndFolding",
+      "label": "堆叠与展褶",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "智能传播",
+        "前沿理论",
+        "媒介哲学"
+      ],
+      "sources": [],
+      "path": "concepts/StackingAndFolding.md",
+      "updated": "2026-12-08",
+      "community": 6,
+      "degree": 3
     },
     {
       "id": "Statelessness",
@@ -1200,7 +1488,7 @@
       "sources": [],
       "path": "concepts/Statelessness.md",
       "updated": "2026-09-23",
-      "community": 7,
+      "community": 6,
       "degree": 9
     },
     {
@@ -1216,8 +1504,8 @@
       "sources": [],
       "path": "concepts/Stereotype.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 6
+      "community": 11,
+      "degree": 7
     },
     {
       "id": "SymbolicInteraction",
@@ -1231,8 +1519,24 @@
       "sources": [],
       "path": "concepts/SymbolicInteraction.md",
       "updated": "2026-10-12",
-      "community": 6,
-      "degree": 6
+      "community": 9,
+      "degree": 11
+    },
+    {
+      "id": "ThreeDimensionalIntegration",
+      "label": "算法—情绪—意义三维整合",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "计算传播",
+        "前沿理论",
+        "研究方法"
+      ],
+      "sources": [],
+      "path": "concepts/ThreeDimensionalIntegration.md",
+      "updated": "2026-12-08",
+      "community": 4,
+      "degree": 2
     },
     {
       "id": "Token",
@@ -1250,7 +1554,7 @@
       ],
       "path": "concepts/Token.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 12
     },
     {
@@ -1270,8 +1574,8 @@
       ],
       "path": "concepts/ToolUse.md",
       "updated": "2026-09-13",
-      "community": 7,
-      "degree": 16
+      "community": 6,
+      "degree": 17
     },
     {
       "id": "TraditionalModernAdvertisingDivide",
@@ -1286,7 +1590,7 @@
       "sources": [],
       "path": "concepts/TraditionalModernAdvertisingDivide.md",
       "updated": "2026-12-02",
-      "community": 9,
+      "community": 12,
       "degree": 3
     },
     {
@@ -1303,8 +1607,8 @@
       "sources": [],
       "path": "concepts/TwoStepFlow.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 10
+      "community": 10,
+      "degree": 12
     },
     {
       "id": "TypesOfCommunication",
@@ -1320,7 +1624,7 @@
       "sources": [],
       "path": "concepts/TypesOfCommunication.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 10,
       "degree": 18
     },
     {
@@ -1336,8 +1640,8 @@
       "sources": [],
       "path": "concepts/UsesAndGratifications.md",
       "updated": "2026-09-15",
-      "community": 8,
-      "degree": 5
+      "community": 10,
+      "degree": 7
     },
     {
       "id": "VectorDatabase",
@@ -1354,8 +1658,24 @@
       ],
       "path": "concepts/VectorDatabase.md",
       "updated": "2026-09-13",
-      "community": 10,
+      "community": 16,
       "degree": 9
+    },
+    {
+      "id": "VisibilityJustice",
+      "label": "可见性正义",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "平台研究",
+        "前沿理论",
+        "算法"
+      ],
+      "sources": [],
+      "path": "concepts/VisibilityJustice.md",
+      "updated": "2026-12-08",
+      "community": 5,
+      "degree": 3
     },
     {
       "id": "WesternPseudohistory",
@@ -1371,8 +1691,8 @@
       "sources": [],
       "path": "concepts/WesternPseudohistory.md",
       "updated": "2026-10-23",
-      "community": 8,
-      "degree": 7
+      "community": 11,
+      "degree": 8
     },
     {
       "id": "WithStatement",
@@ -1387,7 +1707,7 @@
       "sources": [],
       "path": "concepts/WithStatement.md",
       "updated": "2026-10-21",
-      "community": 11,
+      "community": 13,
       "degree": 4
     },
     {
@@ -1404,7 +1724,7 @@
       ],
       "path": "concepts/Workflow.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 14
     },
     {
@@ -1441,7 +1761,7 @@
       ],
       "path": "entities/Anthropic.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 17
     },
     {
@@ -1463,7 +1783,7 @@
       ],
       "path": "entities/ConceptLearner.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 16
     },
     {
@@ -1479,7 +1799,7 @@
       "sources": [],
       "path": "entities/GustaveLeBon.md",
       "updated": "2026-10-24",
-      "community": 2,
+      "community": 8,
       "degree": 10
     },
     {
@@ -1496,7 +1816,7 @@
       "sources": [],
       "path": "entities/HaroldLasswell.md",
       "updated": "2026-10-24",
-      "community": 8,
+      "community": 11,
       "degree": 10
     },
     {
@@ -1532,7 +1852,7 @@
       ],
       "path": "entities/OpenAI.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 15
     },
     {
@@ -1549,7 +1869,7 @@
       ],
       "path": "entities/Pinecone.md",
       "updated": "2026-09-13",
-      "community": 10,
+      "community": 16,
       "degree": 5
     },
     {
@@ -1566,7 +1886,7 @@
       ],
       "path": "entities/WorkBuddy.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 13
     },
     {
@@ -1579,8 +1899,8 @@
       ],
       "sources": [],
       "path": "health-report.md",
-      "updated": "2026-11-12",
-      "community": 12,
+      "updated": "2026-12-02",
+      "community": 14,
       "degree": 0
     },
     {
@@ -1594,7 +1914,7 @@
       "sources": [],
       "path": "index.md",
       "updated": "2026-12-02",
-      "community": 7,
+      "community": 6,
       "degree": 1
     },
     {
@@ -1607,8 +1927,8 @@
       ],
       "sources": [],
       "path": "lint-report.md",
-      "updated": "2026-11-12",
-      "community": 13,
+      "updated": "2026-12-02",
+      "community": 15,
       "degree": 0
     },
     {
@@ -1622,7 +1942,7 @@
       "sources": [],
       "path": "log.md",
       "updated": "2026-12-02",
-      "community": 2,
+      "community": 8,
       "degree": 55
     },
     {
@@ -1647,7 +1967,7 @@
       ],
       "path": "overview.md",
       "updated": "2026-12-02",
-      "community": 11,
+      "community": 1,
       "degree": 87
     },
     {
@@ -1664,7 +1984,7 @@
       ],
       "path": "sources/agent.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 13
     },
     {
@@ -1681,7 +2001,7 @@
       ],
       "path": "sources/concept-relationship.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 10
     },
     {
@@ -1716,7 +2036,7 @@
       ],
       "path": "sources/llm-context.md",
       "updated": "2026-09-15",
-      "community": 7,
+      "community": 6,
       "degree": 13
     },
     {
@@ -1769,7 +2089,7 @@
       ],
       "path": "sources/pumo-era.md",
       "updated": "2026-09-13",
-      "community": 8,
+      "community": 11,
       "degree": 6
     },
     {
@@ -1786,7 +2106,7 @@
       ],
       "path": "sources/skill.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 9
     },
     {
@@ -1804,7 +2124,7 @@
       ],
       "path": "sources/vector-database.md",
       "updated": "2026-09-13",
-      "community": 10,
+      "community": 16,
       "degree": 6
     },
     {
@@ -1826,7 +2146,7 @@
       ],
       "path": "syntheses/agent-context-skill-relationship.md",
       "updated": "2026-09-13",
-      "community": 7,
+      "community": 6,
       "degree": 22
     },
     {
@@ -1843,7 +2163,7 @@
       "sources": [],
       "path": "syntheses/communication-studies-founding-figures.md",
       "updated": "2026-09-15",
-      "community": 8,
+      "community": 11,
       "degree": 13
     },
     {
@@ -1868,6 +2188,24 @@
     }
   ],
   "edges": [
+    {
+      "source": "AIKnowledgeDistillation",
+      "target": "AllportRumorFormula",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AIKnowledgeDistillation",
+      "target": "GenerousEpistemology",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AIKnowledgeDistillation",
+      "target": "Rumor",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
     {
       "source": "AdvertisingAgencySystem",
       "target": "BargainingPower",
@@ -1901,6 +2239,12 @@
     {
       "source": "AgendaSetting",
       "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AgendaSetting",
+      "target": "MediaAsCognition",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2031,6 +2375,12 @@
       "confidence": 1.0
     },
     {
+      "source": "AllportRumorFormula",
+      "target": "MemorableMessages",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "Anonymity",
       "target": "SpiralOfSilence",
       "kind": "EXTRACTED",
@@ -2127,6 +2477,12 @@
       "confidence": 1.0
     },
     {
+      "source": "CentralKitchenContentModel",
+      "target": "NewsNarrativeMovement",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "ClassAndObject",
       "target": "PythonDataType",
       "kind": "EXTRACTED",
@@ -2153,6 +2509,24 @@
     {
       "source": "ClassAndObject",
       "target": "WithStatement",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CognitiveBlending",
+      "target": "MediaAsCognition",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CognitiveBlending",
+      "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CognitiveBlending",
+      "target": "HumanMachineSymbiosis",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2243,6 +2617,30 @@
     {
       "source": "CommonMeaningSpace",
       "target": "EncodingDecoding",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CommunicationAsScene",
+      "target": "LasswellFormula",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CommunicationAsScene",
+      "target": "MediumIsTheMessage",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CommunicationAsScene",
+      "target": "MediaInfrastructuralization",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "CommunicationAsScene",
+      "target": "ThreeDimensionalIntegration",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2559,6 +2957,24 @@
       "confidence": 1.0
     },
     {
+      "source": "DigitalTwin",
+      "target": "MediumIsTheMessage",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "DigitalTwin",
+      "target": "MediaInfrastructuralization",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "DigitalTwin",
+      "target": "PanMediaPerspective",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "EncodingDecoding",
       "target": "TwoStepFlow",
       "kind": "EXTRACTED",
@@ -2579,6 +2995,48 @@
     {
       "source": "Gatekeeping",
       "target": "communication-studies-founding-figures",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "Gatekeeping",
+      "target": "VisibilityJustice",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GenerousEpistemology",
+      "target": "WesternPseudohistory",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GenerousEpistemology",
+      "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GenerousEpistemology",
+      "target": "KnowledgeEquity",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GlobalCommons",
+      "target": "InternationalCommunication",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GlobalCommons",
+      "target": "MediaInfrastructuralization",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GlobalCommons",
+      "target": "KnowledgeEquity",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2667,6 +3125,18 @@
       "confidence": 1.0
     },
     {
+      "source": "GroupTheoryOfPoliticalCommunication",
+      "target": "SpiralOfSilence",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "GroupTheoryOfPoliticalCommunication",
+      "target": "CollectiveBehavior",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "HotAndCoolMedia",
       "target": "MediumIsTheMessage",
       "kind": "EXTRACTED",
@@ -2681,6 +3151,24 @@
     {
       "source": "HotAndCoolMedia",
       "target": "CultivationTheory",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "HumanMachineSymbiosis",
+      "target": "MediaAsCognition",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "HumanMachineSymbiosis",
+      "target": "MachineSocialCapital",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "HumanMachineSymbiosis",
+      "target": "ToolUse",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -2925,6 +3413,12 @@
       "confidence": 1.0
     },
     {
+      "source": "LookingGlassSelf",
+      "target": "SelfInteractionAI",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "MCP",
       "target": "ToolUse",
       "kind": "EXTRACTED",
@@ -2967,6 +3461,42 @@
       "confidence": 1.0
     },
     {
+      "source": "MachineSocialCapital",
+      "target": "SocialInformationSystem",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MachineSocialCapital",
+      "target": "OpinionLeader",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MachineSocialCapital",
+      "target": "TwoStepFlow",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MatterStatesIntimacy",
+      "target": "MediatedAuthenticity",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MatterStatesIntimacy",
+      "target": "HumanMachineSymbiosis",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MatterStatesIntimacy",
+      "target": "SymbolicInteraction",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "MediaArchaeology",
       "target": "MediumIsTheMessage",
       "kind": "EXTRACTED",
@@ -2987,6 +3517,12 @@
     {
       "source": "MediaArchaeology",
       "target": "MediaGeography",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MediaAsCognition",
+      "target": "MediumIsTheMessage",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3015,8 +3551,56 @@
       "confidence": 1.0
     },
     {
+      "source": "MediaInfrastructuralization",
+      "target": "MediumIsTheMessage",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MediaInfrastructuralization",
+      "target": "BiasOfCommunication",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MediatedAuthenticity",
+      "target": "SymbolicInteraction",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MediatedAuthenticity",
+      "target": "PseudoEnvironment",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MediatedAuthenticity",
+      "target": "HotAndCoolMedia",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "MediumIsTheMessage",
       "target": "PanMediaPerspective",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MemorableMessages",
+      "target": "Stereotype",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MemorableMessages",
+      "target": "SymbolicInteraction",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "MemorableMessages",
+      "target": "LookingGlassSelf",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3077,6 +3661,18 @@
     {
       "source": "Memory",
       "target": "RetrievalAugmentedGeneration",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "Memory",
+      "target": "StackingAndFolding",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "Memory",
+      "target": "CognitiveBlending",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3149,6 +3745,24 @@
     {
       "source": "NeedhamQuestion",
       "target": "WesternPseudohistory",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "NegotiatedDigitalFeedback",
+      "target": "SymbolicInteraction",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "NegotiatedDigitalFeedback",
+      "target": "UsesAndGratifications",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "NewsNarrativeMovement",
+      "target": "EncodingDecoding",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3471,6 +4085,18 @@
       "confidence": 1.0
     },
     {
+      "source": "SelfInteractionAI",
+      "target": "SymbolicInteraction",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "SelfInteractionAI",
+      "target": "MediatedAuthenticity",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "Skill",
       "target": "WorkBuddy",
       "kind": "EXTRACTED",
@@ -3567,6 +4193,18 @@
       "confidence": 1.0
     },
     {
+      "source": "StackingAndFolding",
+      "target": "Context",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "StackingAndFolding",
+      "target": "MediaInfrastructuralization",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "Statelessness",
       "target": "Context",
       "kind": "EXTRACTED",
@@ -3611,6 +4249,12 @@
     {
       "source": "SymbolicInteraction",
       "target": "PseudoEnvironment",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "ThreeDimensionalIntegration",
+      "target": "MediaAsCognition",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3723,6 +4367,12 @@
       "confidence": 1.0
     },
     {
+      "source": "UsesAndGratifications",
+      "target": "HumanMachineSymbiosis",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "VectorDatabase",
       "target": "Context",
       "kind": "EXTRACTED",
@@ -3737,6 +4387,18 @@
     {
       "source": "VectorDatabase",
       "target": "vector-database",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "VisibilityJustice",
+      "target": "TwoStepFlow",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "VisibilityJustice",
+      "target": "KnowledgeEquity",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
