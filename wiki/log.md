@@ -23,13 +23,6 @@ last_updated: 2026-12-02
 - 写入规范文件 `AGENTS.md`（页面格式、命名约定、四条工作流）
 - 写入原始资料：`raw/llm-wiki-pattern.md`、`raw/karpathy-llm-wiki-gist.md`
 
-## [2026-12-08] ingest | 媒介经济·效果研究·推论统计·民俗文化 8 概念页（审核上云）
-
-- 新增概念页：PennyPressAndKnowledgeMonopoly（大众报刊：知识垄断的突破口）、AttentionResaleChain（注意力买卖链）、PoliticalPredispositionIndex（政治既有倾向指数 IPP）、AdvertisingOverheating（广告过热）、SamplingDistribution（抽样分布）、ConfidenceIntervalTradeoff（置信区间与置信水平）、FireAndDomesticationDivide（火与驯化：人兽分界）、HeHarmonyInFoodCulture（和：中国饮食文化的底层逻辑）
-- 概念页 83 → 91，页面总数 107 → 115；index/overview 同步更新
-- 回填入链：UsesAndGratifications → AttentionResaleChain / PennyPressAndKnowledgeMonopoly；TwoStepFlow → PoliticalPredispositionIndex
-- 草稿池指向草稿池页的断链改「待建页」纯文本；新页断链与孤儿页为零
-
 ## [2026-09-13] ingest | 概念学习资料：Agent（智能体）
 
 - 来源：`learning-materials/agent.html`
@@ -1863,3 +1856,10 @@ last_updated: 2026-12-02
 - **体检**：health 全绿（129 页）、lint 全绿（断链 0 / 孤儿页 0 / 格式违规 0 / 缺页候选 0）。
 - **图谱重建**：129 节点 / 626 边 / 17 社区；README 规模句同步更新。
 - **来源层说明**：本批页面内容依据用户提供的综述编译页面，其原始文献（各期刊综述与论文）未进入 `raw/`；各页「来源」段已写明出处，`sources` 字段按惯例为空。
+
+## [2026-12-08] ingest | 媒介经济·效果研究·推论统计·民俗文化 8 概念页（审核上云）
+
+- 新增概念页：PennyPressAndKnowledgeMonopoly（大众报刊：知识垄断的突破口）、AttentionResaleChain（注意力买卖链）、PoliticalPredispositionIndex（政治既有倾向指数 IPP）、AdvertisingOverheating（广告过热）、SamplingDistribution（抽样分布）、ConfidenceIntervalTradeoff（置信区间与置信水平）、FireAndDomesticationDivide（火与驯化：人兽分界）、HeHarmonyInFoodCulture（和：中国饮食文化的底层逻辑）
+- 概念页 103 → 111，页面总数 129 → 137；index/overview 同步更新
+- 回填入链：UsesAndGratifications → AttentionResaleChain / PennyPressAndKnowledgeMonopoly；TwoStepFlow → PoliticalPredispositionIndex
+- 草稿池指向草稿池页的断链改「待建页」纯文本；新页断链与孤儿页为零
