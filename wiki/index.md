@@ -144,6 +144,14 @@ last_updated: 2026-12-08
 - [MatterStatesIntimacy（气态／液态／固态亲密）](concepts/MatterStatesIntimacy.md) — 人机亲密关系的三个物态阶段与「间歇性中辍」：固态也能退回气态
 - [GlobalCommons（全球共通）](concepts/GlobalCommons.md) — DeepSeek 开源后提的范式：基础设施、数据、文化意义、主体间四个层次的共享
 - [ThreeDimensionalIntegration（算法—情绪—意义三维整合）](concepts/ThreeDimensionalIntegration.md) — 计算传播学的整合框架：技术、心理、文化三条线拧成一股绳，别各管一段
+- [PennyPressAndKnowledgeMonopoly（大众报刊：知识垄断的突破口）](concepts/PennyPressAndKnowledgeMonopoly.md) — 价格降到最小货币单位、内容转向日常生活：媒介第一次走到普通读者手里；「大众」的教材平视与《乌合之众》精英俯视不是一回事
+- [AttentionResaleChain（注意力买卖链）](concepts/AttentionResaleChain.md) — 一次卖内容常常亏、二次卖注意力才是利润：从便士报到流量，同一本旧账的当代结算名
+- [PoliticalPredispositionIndex（政治既有倾向指数 IPP）](concepts/PoliticalPredispositionIndex.md) — 进场前立场已定，媒介宣传多半被弹回；伊里县调查终结魔弹想象，假说结构可外推到消费与理解
+- [AdvertisingOverheating（广告过热）](concepts/AdvertisingOverheating.md) — 广告增速跑在内容与质量前面：版面暴增、人情广告、新闻广告、标王；标王是浓缩样本
+- [SamplingDistribution（抽样分布）](concepts/SamplingDistribution.md) — 不是数据的分布，是统计量的分布：一个点就是一个样本；大数定律垫底，中间高两边低
+- [ConfidenceIntervalTradeoff（置信区间与置信水平）](concepts/ConfidenceIntervalTradeoff.md) — 宽窄换把握：越宽越容易罩住但越没用，越窄越精确但越容易落空；两个数必须一起报
+- [FireAndDomesticationDivide（火与驯化：人兽分界）](concepts/FireAndDomesticationDivide.md) — 火把不能吃的变成能吃的，驯化把野兽变成依附于人的家畜；盗火受罚与钻木成圣，神话给技术定价的方式是文化性格
+- [HeHarmonyInFoodCulture（和：中国饮食文化的底层逻辑）](concepts/HeHarmonyInFoodCulture.md) — 字义即「把不同的东西弄到一块儿」：食材之和、滋味之和、意境之和；节日食物是仪式的开关
 
 ## Syntheses
 

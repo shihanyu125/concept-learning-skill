@@ -47,3 +47,5 @@ last_updated: 2026-12-02
 - HistoricalSoundChange（待建页） —— 口传文本背后同样有语音史的层累
 - TwoFountainheadsOfChinesePoetry（待建页） —— 中国诗歌的另一组源头坐标
 - [[BiasOfCommunication]]：口传史诗是典型的偏向时间的媒介——靠世代传唱对抗遗忘，与石刻同属一个媒介家族。
+- [[FireAndDomesticationDivide]]：同属中华文化源头的两组坐标——史诗谱系回答「文学从哪来」，火与驯化回答「人从哪来」。
+- [[HeHarmonyInFoodCulture]]：同为民俗文化线的收束概念——一个「和」字收拢中国饮食文化，正如一部史诗收拢一个民族的记忆。

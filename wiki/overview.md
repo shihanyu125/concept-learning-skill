@@ -137,6 +137,8 @@ last_updated: 2026-12-08
 
 ## 修订记录
 
+- **2026-12-08** **页级扩展：新增 8 概念页**（审核上云），概念页 83 → **91**。三个主题群入网：①媒介经济与新闻史三页——[[PennyPressAndKnowledgeMonopoly]]（大众报刊与知识垄断突破口）、[[AttentionResaleChain]]（注意力买卖链：二次销售从便士报到流量）、[[AdvertisingOverheating]]（广告过热：标王是浓缩样本）；②效果研究一页——[[PoliticalPredispositionIndex]]（IPP：既有倾向挡宣传，有限效果论枢纽）；③推论统计两页——[[SamplingDistribution]]（抽样分布：一个点就是一个样本）、[[ConfidenceIntervalTradeoff]]（置信区间：宽窄换把握）；④文化人类学与民俗两页——[[FireAndDomesticationDivide]]（火与驯化：人兽分界与两种火的神话人格）、[[HeHarmonyInFoodCulture]]（和：中国饮食文化的三合）。交叉引用回填：[[UsesAndGratifications]] 补注意力买卖链与大众报刊两条入链，[[TwoStepFlow]] 补 IPP 入链。
+
 - **2026-12-02** **页级扩展：新增 13 概念页**（审核上云），概念页 70 → **83**。四个主题群入网：①广告理论与行业史六页——[[TraditionalModernAdvertisingDivide]]（供需翻转）、[[BrandAdvertisingVsProductAdvertising]]（品牌 vs 产品广告）、[[MultiBrandMatrix]]（多品牌矩阵）、[[AdvertisingAgencySystem]]（代理制）、[[AdvertisingDreamMaking]]（造梦功能）、[[CorporateIdentitySystem]]（CI 三层识别）；②文化研究与传播三页——[[AnachronisticBackfill]]（当代概念回填古代）、[[HeritageLicensingPricingParadox]]（文化授权定价悖论）、[[ConsumerNationalismGuohuoAds]]（消费民族主义与国货广告）；③媒介与内容生产两页——[[PanMediaPerspective]]（泛媒介观）、[[CentralKitchenContentModel]]（中央厨房模式）；④文学与调研各一页——[[HeroicEpics]]（英雄史诗谱系）、[[ParticipantObservationResearch]]（参与式观察）。多页与既有 [[WesternPseudohistory]]、[[CultureIndustry]]、[[MediumIsTheMessage]]、[[Gatekeeping]] 建立交叉引用；广告史与设计线尚有若干下游概念（注意力经济、消费者购买动机等）在审核池排队，其页内双链暂标「待建页」。
 
 - **2026-09-13** 首次成稿。摄取 7 份来源，建立 8 个概念页、6 个实体页、2 个综合页。

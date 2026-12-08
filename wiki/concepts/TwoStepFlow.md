@@ -30,3 +30,4 @@ last_updated: 2026-09-15
 - 与 [[Gatekeeping]] 相连：意见领袖也是人际层的守门人；与 [[PersuasionResearch]] 同属效果研究传统但路径不同（田野调查 vs 实验室）。
 - **人物线**：伊里调查与《人民的选择》出自社会学家**拉扎斯菲尔德**，他本意是检验媒介对投票的影响，却意外发现人际影响的中介作用——见 [[communication-studies-founding-figures|四大奠基人与施拉姆]]。
 - [[MachineSocialCapital]]：两级传播的新变体——「媒体→大模型→人」链路里，大模型是机器意见领袖式的中转节点。
+- [[PoliticalPredispositionIndex]]：同一次伊里县调查的姊妹发现——意见领袖之外，既有倾向也在挡宣传。
