@@ -67,3 +67,7 @@ last_updated: 2026-09-15
 - 程曼丽该文在央视网的**原始刊发时间与原始出处**（纸质/期刊版本）：页面未给出明确日期。
 - 中文译名与英文术语的对应（international communication vs global communication vs transnational communication）：学界用法不统一，本页**未做区分**，需要时查文献。
 - 中国国际传播相关的政策表述与具体年份：本页只转述论文中的表述，**未直接引用任何政策文件原文**。
+
+## 关联
+
+- [[GlobalCommons]]：国际传播范式级新提案——从「跨墙喊话」转向基础设施、数据、意义、主体间四个层次的共享。

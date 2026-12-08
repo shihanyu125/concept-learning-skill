@@ -3,7 +3,7 @@ title: "Wiki Index"
 type: synthesis
 tags: [meta, index]
 sources: []
-last_updated: 2026-12-02
+last_updated: 2026-12-08
 ---
 
 # Wiki Index
@@ -124,6 +124,26 @@ last_updated: 2026-12-02
 - [BrandAdvertisingVsProductAdvertising（品牌广告与产品广告）](concepts/BrandAdvertisingVsProductAdvertising.md) — 卖"记住这个名字"还是"记住这个卖点"；评估标准取决于买的是当期销量还是长期认知资产
 - [AdvertisingDreamMaking（广告的造梦功能）](concepts/AdvertisingDreamMaking.md) — 把匮乏年代的欲望对象拍给你看；今天失效不是广告人变笨，是匮乏没了、情绪转向断舍离
 - [CorporateIdentitySystem（CI 企业形象识别）](concepts/CorporateIdentitySystem.md) — 理念/行为/视觉三层打包的识别系统：MI 是灵魂、BI 是手脚、VI 是脸面；商标是名字，CI 是人设
+- [CommunicationAsScene（作为场景的沟通）](concepts/CommunicationAsScene.md) — 场景不是传播发生的地点，场景就是传播本身；2025 年度综述的「场景化转向」
+- [MediaInfrastructuralization（媒介基础设施化）](concepts/MediaInfrastructuralization.md) — 把媒介当水电公路一样的底层系统研究：技术架构、协议标准、网络化关系三要素
+- [GroupTheoryOfPoliticalCommunication（政治传播的群体理论）](concepts/GroupTheoryOfPoliticalCommunication.md) — 群体才是基本单元：群体靠传播长出来、与政治围绕权力互相塑造
+- [MemorableMessages（难忘信息理论）](concepts/MemorableMessages.md) — 一句话记二十年还能重塑自我：2025 年补齐时间性、效价协商、语境、社会化、可颠覆五命题
+- [VisibilityJustice（可见性正义）](concepts/VisibilityJustice.md) — 「被看见」成了稀缺资源，算法决定谁能被看见——可见性既是权力资源也是规训机制
+- [DigitalTwin（数字孪生）](concepts/DigitalTwin.md) — 不是现实的镜子，是代码搭的可操作环境：风被写成可调用、可替换、可计价的代码
+- [MachineSocialCapital（机器社会资本）](concepts/MachineSocialCapital.md) — 大模型成为交往节点，但本质是对人的社会资本的高效中转，不是取代
+- [MediatedAuthenticity（介态真实）](concepts/MediatedAuthenticity.md) — AI 复生里「说真不真、说假不假」的真实感：靠互动撑起来，错一句就散
+- [GenerousEpistemology（慷慨认识论）](concepts/GenerousEpistemology.md) — 「谁说的都先算一份」：门槛降了，被挡的人进来了，谣言也一起进来了
+- [MediaAsCognition（媒介即认知）](concepts/MediaAsCognition.md) — 媒介即讯息 → 隐喻 → 认知的第三代：AI 搜索连「我自己想吃什么」这步都代劳了
+- [NewsNarrativeMovement（新闻叙事运动）](concepts/NewsNarrativeMovement.md) — 新闻单元从「一篇报道」变成围绕事件的多元主体接力叙事实践
+- [HumanMachineSymbiosis（人机共生）](concepts/HumanMachineSymbiosis.md) — 机器从交互行动者升级为交互主体：从「我使唤它」到「我们一起干活」
+- [CognitiveBlending（认知混合）](concepts/CognitiveBlending.md) — 新闻认知是记者、算法、用户、平台多方认知搅在一起后的产物，不再单人头脑工作
+- [NegotiatedDigitalFeedback（协商式数字反哺）](concepts/NegotiatedDigitalFeedback.md) — 反哺不是单方面教：长辈会不满、会讨价还价，按自己的节奏协商出学会的版本
+- [AIKnowledgeDistillation（AI 大模型知识蒸馏）](concepts/AIKnowledgeDistillation.md) — 知识过大模型「蒸馏器」后：真实还原、部分还原、传播失真、传播幻象四种结果
+- [SelfInteractionAI（自我互动论 · AI 时代）](concepts/SelfInteractionAI.md) — 人机对话本质是为人类主体服务的自我互动：AI 是镜状的对话搭子
+- [StackingAndFolding（堆叠与展褶）](concepts/StackingAndFolding.md) — 借德勒兹褶子看人机交互：每轮对话都在信息空间上叠一层、展一道
+- [MatterStatesIntimacy（气态／液态／固态亲密）](concepts/MatterStatesIntimacy.md) — 人机亲密关系的三个物态阶段与「间歇性中辍」：固态也能退回气态
+- [GlobalCommons（全球共通）](concepts/GlobalCommons.md) — DeepSeek 开源后提的范式：基础设施、数据、文化意义、主体间四个层次的共享
+- [ThreeDimensionalIntegration（算法—情绪—意义三维整合）](concepts/ThreeDimensionalIntegration.md) — 计算传播学的整合框架：技术、心理、文化三条线拧成一股绳，别各管一段
 
 ## Syntheses
 

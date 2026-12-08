@@ -1846,3 +1846,13 @@ last_updated: 2026-12-02
 - **语义层**：本轮无任何页面内容变更（来源层无新增、未建页），无新增矛盾或过时声明风险，故未做全库通读。
 - **状态一致性复核**：审核表侧 584 条记录（待审核 540 / 已上云 42 / 已驳回 2，无已通过），与 12-03 / 12-04 / 12-06 三轮完全持平；草稿池 602 份、最新落稿仍停在 12-02 22:44，12-03 起流水线连续未运行（设备空档），今日无新入池候选。存量 540 条待审核积压为当前主要状态，审核台仍为唯一入口；`media-ecology-school` 双行重复登记与 `cognitive-revolution-challenged` 漏登记两处历史不一致维持原样（只报告不代改）。
 - **图谱**：本节操作未改动任何页面的链接关系。
+
+## [2026-12-08] ingest | 当下传播学前沿理论概念（20 条，用户批准直接上云）
+
+- **来源**：用户提供的资料库页面《当下传播学前沿理论概念 · 10 讲详解》（2026-11-04 整理，口径为 2025 年成果 + 2026 年初发布的年度综述），用户明确指示 20 条概念全部直接上云，跳过审核表流程。
+- **新建 20 个 concept 页**：CommunicationAsScene（场景化转向）、MediaInfrastructuralization（媒介基础设施化）、GroupTheoryOfPoliticalCommunication（政治传播的群体理论）、MemorableMessages（难忘信息理论）、VisibilityJustice（可见性正义）、DigitalTwin（数字孪生/操作性本体）、MachineSocialCapital（机器社会资本）、MediatedAuthenticity（介态真实）、GenerousEpistemology（慷慨认识论）、MediaAsCognition（媒介即认知）、NewsNarrativeMovement（新闻叙事运动）、HumanMachineSymbiosis（人机共生）、CognitiveBlending（认知混合）、NegotiatedDigitalFeedback（协商式数字反哺）、AIKnowledgeDistillation（AI 大模型知识蒸馏）、SelfInteractionAI（自我互动论·AI 时代）、StackingAndFolding（堆叠与展褶）、MatterStatesIntimacy（气态/液态/固态亲密）、GlobalCommons（全球共通）、ThreeDimensionalIntegration（算法—情绪—意义三维整合）。附录速查 10 条同批建页，与 10 讲详解合计 20 条。
+- **去重**：中文关键词＋英文 slug 双口径 grep wiki/、concept-inbox/、CONCEPT-BACKLOG.md，0 命中；「技术反哺」（草稿池）与「协商式数字反哺」确认是两个不同概念。
+- **入链维护**：20 页全部进 index 概念段；从 12 个既有页（LasswellFormula、SpiralOfSilence、MediumIsTheMessage、Gatekeeping、InternationalCommunication、TwoStepFlow、AllportRumorFormula、LookingGlassSelf、KnowledgeEquity、PanMediaPerspective、AgendaSetting、UsesAndGratifications、Rumor、Memory、SymbolicInteraction、CentralKitchenContentModel）补指新页的双链；6 处「待建页」按惯例写纯文本（SelectiveExposure、InformationCocoon、CitizenJournalism、TechnicalFeedback、SentimentAnalysisBasics）。
+- **体检**：health 全绿（129 页）、lint 全绿（断链 0 / 孤儿页 0 / 格式违规 0 / 缺页候选 0）。
+- **图谱重建**：129 节点 / 626 边 / 17 社区；README 规模句同步更新。
+- **来源层说明**：本批页面内容依据用户提供的综述编译页面，其原始文献（各期刊综述与论文）未进入 `raw/`；各页「来源」段已写明出处，`sources` 字段按惯例为空。

@@ -3,7 +3,7 @@ title: "Overview — 跨来源综述"
 type: synthesis
 tags: [meta, overview, synthesis]
 sources: [agent, llm-context, skill, vector-database, concept-relationship, llm-wiki-pattern, llm-wiki-learning-material, karpathy-llm-wiki-gist, pumo-era]
-last_updated: 2026-12-02
+last_updated: 2026-12-08
 ---
 
 # Overview — 跨来源综述
@@ -66,6 +66,9 @@ last_updated: 2026-12-02
   - **人物锚点（2 个实体页）**：[[GustaveLeBon]]（勒庞）、[[HaroldLasswell]]（拉斯韦尔）。前者是群体心理诸页的命题来源，后者填补了 [[LasswellFormula]] 长期"有理论、无人物页"的缺口。
   - **另四页**：[[BargainingPower]]（议价能力，组织与资源分配）、[[ConceptAsTool]]（概念即工具，方法论）、[[WithStatement]]（Python 上下文管理器）、[[WesternPseudohistory]]（西方伪史论，史学辨伪线）。
   - **就地修补**：新增页里发现 6 处残缺双链（缺开括号，形如 `群体暗示|群体暗示]]`），已统一修好；另从 [[ProgressiveDisclosure]]、[[ClassAndObject]]、[[LasswellFormula]]、[[NeedhamQuestion]] 四处补入链，孤儿页归零。
+- **2026-12-08 页级扩展**：经用户批准整批直接上云，一次新建 **20 个概念页**，概念页 83 → **103**，页面总数 109 → **129**。
+  - **传播学前沿理论线（20 页）**：全部出自 2025 年度综述与年度报告口径——综述级转向 2 页（[[CommunicationAsScene]] 场景化转向、[[MediaInfrastructuralization]] 基础设施化）；理论建构 3 页（[[GroupTheoryOfPoliticalCommunication]]、[[MemorableMessages]]、[[GenerousEpistemology]]）；平台与算法 3 页（[[VisibilityJustice]]、[[MediaAsCognition]]、[[ThreeDimensionalIntegration]]）；智能传播原创概念 10 页（[[MachineSocialCapital]]、[[MediatedAuthenticity]]、[[NewsNarrativeMovement]]、[[HumanMachineSymbiosis]]、[[CognitiveBlending]]、[[NegotiatedDigitalFeedback]]、[[AIKnowledgeDistillation]]、[[SelfInteractionAI]]、[[StackingAndFolding]]、[[MatterStatesIntimacy]]、[[GlobalCommons]]、[[DigitalTwin]]）。这批页面与既有 14 个经典理论页形成「经典—前沿」的对照面：[[MediumIsTheMessage]] → [[MediaAsCognition]] 是「媒介即 X」的三代家谱，[[LasswellFormula]] → [[CommunicationAsScene]] 是线性范式到场景范式的更替，[[TwoStepFlow]] → [[MachineSocialCapital]] 是意见领袖链路到机器中转链路的升级。
+  - **来源层说明**：本批材料取自用户提供的年度综述编译页面，原始文献未进入 `raw/`；各页「来源」段写明期刊出处（部分含 DOI），`sources` 留空。
 
 ## 四条线怎么接在一起
 

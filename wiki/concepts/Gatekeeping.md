@@ -33,3 +33,4 @@ last_updated: 2026-09-15
 ## 相关概念
 
 - [[CentralKitchenContentModel|中央厨房模式]] — 集约化入口＝放大后的把关位置：入口筛一遍，所有端跟着一遍
+- [[VisibilityJustice]]：把关的位置从编辑部移进推荐系统——「谁能被看见」成了新的把关问题。
