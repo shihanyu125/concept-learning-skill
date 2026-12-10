@@ -3,12 +3,12 @@ title: "Lint Report"
 type: synthesis
 tags: [meta, lint-report]
 sources: []
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Lint Report — 内容体检（确定性部分）
 
-生成时间：2026-12-08 · 由 `tools/lint.py` 生成 · 共 137 个页面
+生成时间：2026-12-10 · 由 `tools/lint.py` 生成 · 共 138 个页面
 
 **问题总数：0**
 

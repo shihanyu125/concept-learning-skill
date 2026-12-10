@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-08",
+  "built_at": "2026-12-10",
   "builder": "tools/build_graph.py",
   "method": {
     "pass1": "确定性解析 [[双链]] → EXTRACTED",
@@ -7,9 +7,9 @@
     "clustering": "Louvain 第一层（贪心模块度优化，纯标准库实现）"
   },
   "stats": {
-    "nodes": 137,
-    "edges": 687,
-    "extracted": 662,
+    "nodes": 138,
+    "edges": 690,
+    "extracted": 665,
     "inferred": 25,
     "communities": 20
   },
@@ -91,9 +91,9 @@
       ],
       "sources": [],
       "path": "concepts/AgendaSetting.md",
-      "updated": "2026-09-15",
+      "updated": "2026-12-10",
       "community": 14,
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "Agent",
@@ -245,7 +245,7 @@
       "sources": [],
       "path": "concepts/BiasOfCommunication.md",
       "updated": "2026-09-15",
-      "community": 10,
+      "community": 9,
       "degree": 9
     },
     {
@@ -308,7 +308,7 @@
       "sources": [],
       "path": "concepts/CognitiveBlending.md",
       "updated": "2026-12-08",
-      "community": 9,
+      "community": 10,
       "degree": 5
     },
     {
@@ -357,7 +357,7 @@
       "sources": [],
       "path": "concepts/CommunicationAsScene.md",
       "updated": "2026-12-08",
-      "community": 10,
+      "community": 9,
       "degree": 5
     },
     {
@@ -542,9 +542,9 @@
       ],
       "sources": [],
       "path": "concepts/CultivationTheory.md",
-      "updated": "2026-09-15",
-      "community": 10,
-      "degree": 5
+      "updated": "2026-12-10",
+      "community": 9,
+      "degree": 6
     },
     {
       "id": "CultureIndustry",
@@ -576,7 +576,7 @@
       "sources": [],
       "path": "concepts/DigitalTwin.md",
       "updated": "2026-12-08",
-      "community": 10,
+      "community": 9,
       "degree": 4
     },
     {
@@ -659,7 +659,7 @@
       "sources": [],
       "path": "concepts/GlobalCommons.md",
       "updated": "2026-12-08",
-      "community": 10,
+      "community": 9,
       "degree": 4
     },
     {
@@ -808,7 +808,7 @@
       "sources": [],
       "path": "concepts/HotAndCoolMedia.md",
       "updated": "2026-10-12",
-      "community": 10,
+      "community": 9,
       "degree": 8
     },
     {
@@ -824,7 +824,7 @@
       "sources": [],
       "path": "concepts/HumanMachineSymbiosis.md",
       "updated": "2026-12-08",
-      "community": 9,
+      "community": 10,
       "degree": 7
     },
     {
@@ -858,7 +858,7 @@
       ],
       "path": "concepts/InternationalCommunication.md",
       "updated": "2026-09-15",
-      "community": 10,
+      "community": 9,
       "degree": 12
     },
     {
@@ -908,6 +908,23 @@
       "updated": "2026-09-15",
       "community": 7,
       "degree": 6
+    },
+    {
+      "id": "KnowledgeGap",
+      "label": "知沟（Knowledge Gap）",
+      "type": "concept",
+      "tags": [
+        "传播学",
+        "宏观效果",
+        "经典理论",
+        "知识沟",
+        "蒂奇诺"
+      ],
+      "sources": [],
+      "path": "concepts/KnowledgeGap.md",
+      "updated": "2026-12-10",
+      "community": 14,
+      "degree": 3
     },
     {
       "id": "LLMWiki",
@@ -1023,7 +1040,7 @@
       "sources": [],
       "path": "concepts/MediaArchaeology.md",
       "updated": "2026-11-12",
-      "community": 10,
+      "community": 9,
       "degree": 5
     },
     {
@@ -1039,7 +1056,7 @@
       "sources": [],
       "path": "concepts/MediaAsCognition.md",
       "updated": "2026-12-08",
-      "community": 9,
+      "community": 10,
       "degree": 6
     },
     {
@@ -1057,7 +1074,7 @@
       "sources": [],
       "path": "concepts/MediaGeography.md",
       "updated": "2026-11-12",
-      "community": 10,
+      "community": 9,
       "degree": 6
     },
     {
@@ -1073,7 +1090,7 @@
       "sources": [],
       "path": "concepts/MediaInfrastructuralization.md",
       "updated": "2026-12-08",
-      "community": 10,
+      "community": 9,
       "degree": 7
     },
     {
@@ -1105,7 +1122,7 @@
       "sources": [],
       "path": "concepts/MediumIsTheMessage.md",
       "updated": "2026-10-12",
-      "community": 10,
+      "community": 9,
       "degree": 14
     },
     {
@@ -1284,7 +1301,7 @@
       "sources": [],
       "path": "concepts/PanMediaPerspective.md",
       "updated": "2026-12-02",
-      "community": 10,
+      "community": 9,
       "degree": 5
     },
     {
@@ -1579,9 +1596,9 @@
       ],
       "sources": [],
       "path": "concepts/SpiralOfSilence.md",
-      "updated": "2026-09-15",
+      "updated": "2026-12-10",
       "community": 1,
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "SpiritualIntercourse",
@@ -1675,7 +1692,7 @@
       "sources": [],
       "path": "concepts/ThreeDimensionalIntegration.md",
       "updated": "2026-12-08",
-      "community": 9,
+      "community": 10,
       "degree": 3
     },
     {
@@ -2039,7 +2056,7 @@
       ],
       "sources": [],
       "path": "health-report.md",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "community": 17,
       "degree": 0
     },
@@ -2067,7 +2084,7 @@
       ],
       "sources": [],
       "path": "lint-report.md",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "community": 18,
       "degree": 0
     },
@@ -2385,6 +2402,12 @@
     {
       "source": "AgendaSetting",
       "target": "Gatekeeping",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "AgendaSetting",
+      "target": "KnowledgeGap",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
@@ -3133,6 +3156,12 @@
       "confidence": 1.0
     },
     {
+      "source": "CultivationTheory",
+      "target": "KnowledgeGap",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
       "source": "CultureIndustry",
       "target": "EncodingDecoding",
       "kind": "EXTRACTED",
@@ -3513,6 +3542,12 @@
     {
       "source": "KnowledgeEquity",
       "target": "PumoEra",
+      "kind": "EXTRACTED",
+      "confidence": 1.0
+    },
+    {
+      "source": "KnowledgeGap",
+      "target": "SpiralOfSilence",
       "kind": "EXTRACTED",
       "confidence": 1.0
     },
