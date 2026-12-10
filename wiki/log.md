@@ -1879,3 +1879,9 @@ last_updated: 2026-12-02
 
 - **确定性体检**：断链 0、孤儿页 0、格式违规 0、缺页候选 0，全部通过。
 - **语义层**：本轮无任何页面内容变更（来源层无新增、未建页），无新增矛盾或过时声明风险，故未做全库通读。
+
+## [2026-12-10] scaffold | 知沟（Knowledge Gap）概念页
+
+- 新增 concept 页 KnowledgeGap（蒂奇诺等 1970；SES 差异下的知识获取速度差），补齐四个宏观效果理论里唯一缺页的一个。
+- 入链：AgendaSetting、CultivationTheory、SpiralOfSilence 三页互指；index 概念段已收录。
+- 来源等级：教材通说，原文未逐字核对，`sources` 为空属如实记录。

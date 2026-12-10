@@ -3,7 +3,7 @@ title: "议程设置（Agenda Setting）"
 type: concept
 tags: [传播学, 经典理论, 效果研究, 麦库姆斯, 肖恩]
 sources: []
-last_updated: 2026-09-15
+last_updated: 2026-12-10
 ---
 
 # 议程设置（Agenda Setting）
@@ -29,4 +29,5 @@ last_updated: 2026-09-15
 - 与 [[PseudoEnvironment]] 的关系：拟态环境是 1922 年的哲学判断，议程设置是它的可实测后代——考试里先讲祖先再讲子孙。
 - 与 [[Gatekeeping]] 的关系：把关是"过程"，议程是"结果"——编辑守门守出来的正是媒介议程。
 - 算法时代：热搜榜、信息流排序是议程设置的工业化版本。
+- 与 [[KnowledgeGap]]：议程管"你关注什么"，知沟管"你知道多少"——同一场传播里的两个作用点。
 - [[MediaAsCognition]]：内容代理机制是议程设置的进一步进化——不止排优先级，连认知边界都预设好了。

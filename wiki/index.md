@@ -71,6 +71,7 @@ last_updated: 2026-12-08
 - [AgendaSetting（议程设置）](concepts/AgendaSetting.md) — 媒介不能决定你怎么想，但很能决定你想什么；1972
 - [SpiralOfSilence（沉默的螺旋）](concepts/SpiralOfSilence.md) — 怕孤立使少数派闭嘴、多数声浪越滚越大；1980
 - [CultivationTheory（培养理论）](concepts/CultivationTheory.md) — 电视不改变你一时想法，它把你"泡"出世界观；格伯纳
+- [KnowledgeGap（知沟）](concepts/KnowledgeGap.md) — 信息变多，知识差距反而拉大；蒂奇诺等 1970
 - [BiasOfCommunication（传播的偏向）](concepts/BiasOfCommunication.md) — 文明用什么媒介就长成什么形状；英尼斯 1951
 - [MediumIsTheMessage（媒介即讯息）](concepts/MediumIsTheMessage.md) — 改变社会的是媒介本身，不是它运送的内容；麦克卢汉 1964
 - [EncodingDecoding（编码 / 解码）](concepts/EncodingDecoding.md) — 传者装意义、观者按立场拆；三种解码姿态；霍尔 1973

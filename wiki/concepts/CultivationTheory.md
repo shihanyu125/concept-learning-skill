@@ -3,7 +3,7 @@ title: "培养理论（Cultivation Theory）"
 type: concept
 tags: [传播学, 宏观效果, 经典理论, 电视研究, 格伯纳]
 sources: []
-last_updated: 2026-09-15
+last_updated: 2026-12-10
 ---
 
 # 培养理论（Cultivation Theory）
@@ -28,3 +28,4 @@ last_updated: 2026-09-15
 
 - 分析短视频"信息流沉浸"对世界观的塑造（如长期刷负面新闻 → 觉得社会险恶）。
 - 与 [[SpiralOfSilence]] 同属宏观效果论；与 [[MediumIsTheMessage]] 呼应——都在讲"媒介本身在塑造"，只是格伯纳盯"内容流量的累积效应"，麦克卢汉盯"媒介形式本身"。
+- 与 [[KnowledgeGap]]：培养讲长期涵化下的**世界观趋同**，知沟讲信息流入下的**知识分化**——一个收拢，一个拉开。

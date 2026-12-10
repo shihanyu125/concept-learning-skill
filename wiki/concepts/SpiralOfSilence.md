@@ -3,7 +3,7 @@ title: "沉默的螺旋（Spiral of Silence）"
 type: concept
 tags: [传播学, 宏观效果, 经典理论, 舆论, 诺埃勒-诺依曼]
 sources: []
-last_updated: 2026-09-15
+last_updated: 2026-12-10
 ---
 
 # 沉默的螺旋（Spiral of Silence）
@@ -34,3 +34,4 @@ last_updated: 2026-09-15
 与 [[CultivationTheory]] 同属宏观效果论：一个讲"说出来的压力"，一个讲"看出来的世界观"；与 [[AgendaSetting]] 相连——媒介排议题的同时也在营造"大家都在关心什么"的气候。诺埃勒-诺依曼把舆论称作"我们的社会皮肤"，此处说的**舆论**本身已独立成页，见 [[PublicOpinion|舆论 / 公众舆论]]（该页讲的是舆论如何形成与失真，本页讲的是舆论如何反过来压迫个人的表达）；舆论主要发生在 [[TypesOfCommunication|大众传播与群体传播]] 两层。
 
 - [[GroupTheoryOfPoliticalCommunication]]：2025 年新理论把群体升级为政治传播的基本单元——本页的「圈子气候」在群体框架下被重新解释为群际权力关系。
+- [[KnowledgeGap]]：一个管"敢不敢说"（表达），一个管"知不知道"（知识分布）——同属宏观效果，作用点不同。
