@@ -153,6 +153,19 @@ last_updated: 2026-12-08
 - [ConfidenceIntervalTradeoff（置信区间与置信水平）](concepts/ConfidenceIntervalTradeoff.md) — 宽窄换把握：越宽越容易罩住但越没用，越窄越精确但越容易落空；两个数必须一起报
 - [FireAndDomesticationDivide（火与驯化：人兽分界）](concepts/FireAndDomesticationDivide.md) — 火把不能吃的变成能吃的，驯化把野兽变成依附于人的家畜；盗火受罚与钻木成圣，神话给技术定价的方式是文化性格
 - [HeHarmonyInFoodCulture（和：中国饮食文化的底层逻辑）](concepts/HeHarmonyInFoodCulture.md) — 字义即「把不同的东西弄到一块儿」：食材之和、滋味之和、意境之和；节日食物是仪式的开关
+- [MagicBulletTheory（魔弹论）](concepts/MagicBulletTheory.md) — 效果研究第一代范式：媒介是魔弹、受众是靶子；伊里县调查证伪后，效果研究从媒介本位转向受众本位
+- [ThreeSocialConditionsOfPennyPress（大众报纸诞生的三个社会条件）](concepts/ThreeSocialConditionsOfPennyPress.md) — 工业革命造出必须快卖的商品、内战把社会切换成市场购买、西进铺好基建与读者群——三者叠加共振才等来廉价报纸
+- [ThreeWsContentFormula（三个 W：大众报纸的内容公式）](concepts/ThreeWsContentFormula.md) — 女人、金钱、犯罪三类共同兴趣配煽情手法：大众报纸商业模式的内容引擎，今天热搜与短视频的三大流量池仍与之同构
+- [ComputationalAdvertising（计算广告）](concepts/ComputationalAdvertising.md) — 不是广告形态而是运作方法：情境、广告、用户三者匹配；精准投放解决人对，它进一步要求时机与语境也对
+- [IntegratedMarketingCommunication（整合营销传播 IMC）](concepts/IntegratedMarketingCommunication.md) — 台前台后必须是一个人设：员工言行、代工厂与关联方新闻同样在塑造认知；检验法是出得厅堂也对得上后厨
+- [PseudoDemandAndAlgorithmDomestication（伪需求与算法驯化）](concepts/PseudoDemandAndAlgorithmDomestication.md) — 推送先于欲望，刷到的内容被投喂成伪需求；以为在用算法，实际被算法塑造——使用与满足链条的需求一环被人预先安排
+- [TwoRecommendationMechanisms（两种推荐机制）](concepts/TwoRecommendationMechanisms.md) — 基于内容的推荐只看你本人，协同过滤把画像扩成「你+关系网」：朋友搜过的东西出现在你面前，且你不知情
+- [FilterBubble（过滤气泡）](concepts/FilterBubble.md) — 算法按个人画像持续生成看不见的个性化过滤层：你没主动挑选、也察觉不到它的存在；与信息茧房的分工是装置 vs. 结果
+- [ReCentralization（再中心化）](concepts/ReCentralization.md) — 去中心化之后流量分配权、数据与规则制定权悄悄聚拢到平台：新中心比旧媒体中心更不透明
+- [NetworkAgendaSetting（网络议程设置 NAS）](concepts/NetworkAgendaSetting.md) — 议程设置第三层次：媒体影响的对象从议题节点变成议题间的关联结构；算法共现投喂天然是 NAS 式操作
+- [ReverseAgendaSetting（反向议程设置）](concepts/ReverseAgendaSetting.md) — 议程箭头掉头：公众网络热议反过来设置传统媒体议程；与 NAS 合起来才是双向互构的完整图景
+- [ReverseSpiralOfSilence（反沉默螺旋）](concepts/ReverseSpiralOfSilence.md) — 匿名削弱孤立恐惧、圈层聚合提供替代气候感知：少数意见可能越压越响；参照系从全社会换成圈层+平台可见性
+- [PrefigurativeCulture（后喻文化）](concepts/PrefigurativeCulture.md) — 米德三型框架的第三型：变化快到长辈经验整体过期时文化传承箭头掉头——数字反哺、技术反哺的学理源头
 
 ## Syntheses
 

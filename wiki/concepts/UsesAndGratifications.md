@@ -32,3 +32,5 @@ last_updated: 2026-09-15
 - [[AttentionResaleChain]]：受众一侧的另一副面孔——你用内容换满足，媒介把你打包卖给广告主。
 - [[PennyPressAndKnowledgeMonopoly]]：受众作为「大众」的教材画像，与使用与满足的「各有需求」互补。
 - [[HumanMachineSymbiosis]]：机器从工具升级为交往主体，「媒体等同」的边界条件正是共生关系的判断题。
+- [[MagicBulletTheory]]：第一代范式把受众当靶子，本理论正是对那次高估的反击——受众端着盘子自己挑。
+- [[PseudoDemandAndAlgorithmDomestication]]：算法时代对本理论的挑战——推送先于欲望，「你打开手机时的需求」可能不是你的。

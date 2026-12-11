@@ -34,3 +34,4 @@ last_updated: 2026-09-15
 
 - [[CentralKitchenContentModel|中央厨房模式]] — 集约化入口＝放大后的把关位置：入口筛一遍，所有端跟着一遍
 - [[VisibilityJustice]]：把关的位置从编辑部移进推荐系统——「谁能被看见」成了新的把关问题。
+- [[ReCentralization]] —— 把守权转移史的结构结局：新中心（平台）的排序逻辑藏在算法黑箱里，可见性反而下降。

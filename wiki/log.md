@@ -1885,3 +1885,10 @@ last_updated: 2026-12-02
 - 新增 concept 页 KnowledgeGap（蒂奇诺等 1970；SES 差异下的知识获取速度差），补齐四个宏观效果理论里唯一缺页的一个。
 - 入链：AgendaSetting、CultivationTheory、SpiralOfSilence 三页互指；index 概念段已收录。
 - 来源等级：教材通说，原文未逐字核对，`sources` 为空属如实记录。
+
+## [2026-12-11] ingest | 概念页批量新增：经典理论修正与算法时代 13 页（审核上云）
+
+- 经审核表逐条三路核验（filter / 全表 / 单条 get 均=「已通过」），13 份草稿直搬 TitleCase 入 wiki/concepts/：NetworkAgendaSetting、ReverseAgendaSetting、FilterBubble、ReCentralization、ReverseSpiralOfSilence、PrefigurativeCulture、MagicBulletTheory、PseudoDemandAndAlgorithmDomestication、TwoRecommendationMechanisms、ComputationalAdvertising、IntegratedMarketingCommunication、ThreeWsContentFormula、ThreeSocialConditionsOfPennyPress。概念页 112 → 125。
+- 页内整理：2 处「同批待建页」互指改真双链；3 处指向池内待建页的双链改「待建页」纯文本（信息茧房 / 算法黑箱 / 技术反哺）；2 处草池引用改既有真页双链（[[FilterBubble]]、[[KnowledgeGap]]）；1 处改「双重选择标准（待建页）」纯文本。
+- 入链回填 7 页：AgendaSetting +2、SpiralOfSilence +1、UsesAndGratifications +2、AttentionResaleChain +3、PennyPressAndKnowledgeMonopoly +2、Gatekeeping +1、NegotiatedDigitalFeedback +1、CorporateIdentitySystem +1。
+- index.md 概念段 +13 行；overview.md 补 2026-12-11 条目；图谱与报告另行重建。

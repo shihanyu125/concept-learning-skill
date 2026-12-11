@@ -48,3 +48,6 @@ last_updated: 2026-12-07
 - [[PennyPressAndKnowledgeMonopoly]] —— 价格革命：注意力生意能成立的前置条件
 - [[PennyPressAndKnowledgeMonopoly]] —— 价格革命：注意力生意能成立的前置条件
 - 待建页：注意力经济、媒介的二次售卖、受众商品论
+- [[ThreeWsContentFormula]] —— 内容侧引擎：三个 W 配煽情手法把注意力吸过来，本页把它变现
+- [[ComputationalAdvertising]] —— 变现侧发动机：匹配精度越高，注意力单价越高
+- [[FilterBubble]] —— 泡泡越贴合你，你的注意力越好卖

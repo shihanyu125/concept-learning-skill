@@ -46,3 +46,5 @@ last_updated: 2026-12-07
 - [[Anonymity]] —— 大众五特征之一，单个受众彼此不知道对方是谁
 - [[UsesAndGratifications]] —— 看见"同质中各有需求"之后，研究自然转向受众自己拿媒介做什么
 - [[AttentionResaleChain]] —— 注意力买卖链：大众报刊的价格革命正是二次销售模式的前置条件
+- [[ThreeWsContentFormula]] —— 内容侧：三个 W 的共同兴趣公式是便士报撬动知识垄断的内容杠杆
+- [[ThreeSocialConditionsOfPennyPress]] —— 土壤侧：工业革命、内战、西进三个社会条件叠加共振，廉价报纸才起得来

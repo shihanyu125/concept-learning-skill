@@ -3,7 +3,7 @@ title: "Overview — 跨来源综述"
 type: synthesis
 tags: [meta, overview, synthesis]
 sources: [agent, llm-context, skill, vector-database, concept-relationship, llm-wiki-pattern, llm-wiki-learning-material, karpathy-llm-wiki-gist, pumo-era]
-last_updated: 2026-12-08
+last_updated: 2026-12-11
 ---
 
 # Overview — 跨来源综述
@@ -69,6 +69,10 @@ last_updated: 2026-12-08
 - **2026-12-08 页级扩展**：经用户批准整批直接上云，一次新建 **20 个概念页**，概念页 83 → **103**，页面总数 109 → **129**。
   - **传播学前沿理论线（20 页）**：全部出自 2025 年度综述与年度报告口径——综述级转向 2 页（[[CommunicationAsScene]] 场景化转向、[[MediaInfrastructuralization]] 基础设施化）；理论建构 3 页（[[GroupTheoryOfPoliticalCommunication]]、[[MemorableMessages]]、[[GenerousEpistemology]]）；平台与算法 3 页（[[VisibilityJustice]]、[[MediaAsCognition]]、[[ThreeDimensionalIntegration]]）；智能传播原创概念 10 页（[[MachineSocialCapital]]、[[MediatedAuthenticity]]、[[NewsNarrativeMovement]]、[[HumanMachineSymbiosis]]、[[CognitiveBlending]]、[[NegotiatedDigitalFeedback]]、[[AIKnowledgeDistillation]]、[[SelfInteractionAI]]、[[StackingAndFolding]]、[[MatterStatesIntimacy]]、[[GlobalCommons]]、[[DigitalTwin]]）。这批页面与既有 14 个经典理论页形成「经典—前沿」的对照面：[[MediumIsTheMessage]] → [[MediaAsCognition]] 是「媒介即 X」的三代家谱，[[LasswellFormula]] → [[CommunicationAsScene]] 是线性范式到场景范式的更替，[[TwoStepFlow]] → [[MachineSocialCapital]] 是意见领袖链路到机器中转链路的升级。
   - **来源层说明**：本批材料取自用户提供的年度综述编译页面，原始文献未进入 `raw/`；各页「来源」段写明期刊出处（部分含 DOI），`sources` 留空。
+- **2026-12-11 页级扩展：新增 13 概念页**（审核上云），概念页 103（12-10 增 KnowledgeGap 后为 112）→ **125**。两个主题群入网：
+  - **经典理论补全与网络时代修正（6 页）**：[[MagicBulletTheory]]（效果研究第一代范式，被伊里县调查证伪的起点）、[[NetworkAgendaSetting]]（议程设置第三层：影响对象从议题节点变成关联结构）、[[ReverseAgendaSetting]]（公众议程反向设置媒体议程，与 NAS 合成双向互构）、[[ReverseSpiralOfSilence]]（沉默的螺旋的网络反向修正）、[[FilterBubble]]（过滤气泡：算法装置层，与信息茧房分工为装置 vs. 结果）、[[ReCentralization]]（再中心化：去中心化之后的平台权力聚拢）。[[AgendaSetting]] 补 NAS 与反向两条入链，[[SpiralOfSilence]] 补反螺旋入链，[[Gatekeeping]] 补再中心化入链。
+  - **算法时代受众与广告（4 页）+ 新闻史骨架（3 页）**：[[PseudoDemandAndAlgorithmDomestication]]（伪需求与算法驯化：使用与满足的需求一环被预先安排）、[[TwoRecommendationMechanisms]]（内容推荐与协同过滤）、[[ComputationalAdvertising]]（情境-广告-用户三元匹配）、[[IntegratedMarketingCommunication]]（IMC：台前台后一致）；[[ThreeSocialConditionsOfPennyPress]]（工业革命×内战×西进的叠加共振）、[[ThreeWsContentFormula]]（女人/金钱/犯罪的内容公式）、[[PrefigurativeCulture]]（米德后喻文化：数字反哺的学理源头）。[[UsesAndGratifications]] 补魔弹与伪需求两条入链，[[AttentionResaleChain]] 补三个 W、计算广告、过滤气泡三条入链，[[PennyPressAndKnowledgeMonopoly]] 补两个新闻史页入链，[[NegotiatedDigitalFeedback]] 与 [[CorporateIdentitySystem]] 各补一条。
+  - **来源层说明**：材料来自 12 月上旬的传播学与广告史通识整理（教材表述 / 通用共识口径）；出处标注沿用各页「来源」段的诚实分级（已核对二手综述 / 未读原文待核实）。
 
 ## 四条线怎么接在一起
 

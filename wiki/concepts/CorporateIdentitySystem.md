@@ -42,3 +42,4 @@ last_updated: 2026-12-02
 - [[BrandAdvertisingVsProductAdvertising]]：CI 导入的广告在类型上属品牌广告。
 - AttentionEconomy（待建页）：识别系统的意义在于让注意力第一次扫过时就能归档。
 - [[MultiBrandMatrix]]：品牌战略的另一层——CI 向内塑造一家企业的识别，矩阵向外布一个品牌的阵列。
+- [[IntegratedMarketingCommunication]]：同期引入、目标同向——CI 可视为 IMC 体系里「统一形象」的一部分。
