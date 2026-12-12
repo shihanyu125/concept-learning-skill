@@ -1892,3 +1892,19 @@ last_updated: 2026-12-02
 - 页内整理：2 处「同批待建页」互指改真双链；3 处指向池内待建页的双链改「待建页」纯文本（信息茧房 / 算法黑箱 / 技术反哺）；2 处草池引用改既有真页双链（[[FilterBubble]]、[[KnowledgeGap]]）；1 处改「双重选择标准（待建页）」纯文本。
 - 入链回填 7 页：AgendaSetting +2、SpiralOfSilence +1、UsesAndGratifications +2、AttentionResaleChain +3、PennyPressAndKnowledgeMonopoly +2、Gatekeeping +1、NegotiatedDigitalFeedback +1、CorporateIdentitySystem +1。
 - index.md 概念段 +13 行；overview.md 补 2026-12-11 条目；图谱与报告另行重建。
+
+## [2026-12-12] health | 例行体检（23:19 轮次正点触发）
+
+- **轮次说明**：本轮为 2026-12-12 23:19 定时轮次；12-11 晚 22:30 流水线已先行完成 13 概念落地并推送（34c8a6d、f8f6b29），序列无实际断档。
+- **体检**：结构体检、内容体检与人工八项复核全部通过（151 页 = 125 concept + 9 source + 9 entity + 3 synthesis + 5 元页面；双链 1354 条错配 0、markdown 链接 169 条断 0、命名违规 0、type 错配 0、index 149 条目漏收 0、指向缺失 0；四处计数互相印证——overview 正文 9 / sources 字段 9 / 实际 9，README 规模句 151 页 125 concept），与上轮一致，零修复项。
+- **生成物处置**：两份体检报告以 --save 刷新后 diff 仅日期戳（last_updated 与生成时间两处），按惯例还原不提交；本轮未重建图谱（零链接变化）。
+
+## [2026-12-12] ingest | 例行来源层核对（23:19 轮次）
+
+- **来源层**：`raw/` 共 11 项，其中与 `learning-materials/` 同名的 8 份逐个比对 md5 全部一致，无新增资料；未摄取、未建页、未改 `overview.md`。
+- **已知历史遗留（只报告不修改）**：`raw/README.md` 两处失真（llm-wiki.html 的 md5 记录过期、"副本"段计数 6/7 不一致）、`pumo.html` 成品无 `raw/` 副本，以及两份自制教学演示成品在学习材料区暂无 `raw/` 原件（是否入库均待用户授权），维持挂起。
+
+## [2026-12-12] lint | 例行内容体检（23:19 轮次）
+
+- **确定性体检**：断链 0、孤儿页 0、格式违规 0、缺页候选 0，全部通过。
+- **语义层**：本轮无任何页面内容变更（来源层无新增、未建页），无新增矛盾或过时声明风险，故未做全库通读。
