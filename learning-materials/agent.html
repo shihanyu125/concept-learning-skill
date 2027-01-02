@@ -44,7 +44,7 @@
     <p>学完这个概念，你应该能做到：</p>
     <ul>
       <li>用自己的话说出 Agent 和普通聊天机器人的区别</li>
-      <li>讲清 Agent 与「工作流 Workflow」的本质差别</li>
+      <li>分得清 Agent 和「工作流 Workflow」的差别</li>
       <li>判断一个任务到底该不该用 Agent</li>
     </ul>
   </div>
@@ -58,21 +58,21 @@
     <h2><span class="n">3</span>一句话解释（我的理解）</h2>
     <p><b>Agent 是一个「能自己拿主意、自己动手做事」的 AI 程序。</b>普通聊天机器人只能回答你问题；而 Agent 会在接到一个目标后，自己拆步骤、自己决定下一步干什么、自己调用工具，一步步把目标完成。</p>
     <div class="analogy">
-      <b>生活类比：</b>普通 AI 像一位「只会给你建议的顾问」——你问它「怎么订机票」，它告诉你步骤，但不动手。Agent 则像一位「能直接替你办事的助理」——你说「帮我订张明天的机票」，它自己查航班、比价格、下单、确认，全程不用你一步步指挥。
+      <b>生活类比：</b>普通 AI 像一位「只会给你建议的顾问」，你问它「怎么订机票」，它告诉你步骤，但不动手。Agent 则像一位「能直接替你办事的助理」，你说「帮我订张明天的机票」，它自己查航班、比价格、下单、确认，全程不用你一步步指挥。
     </div>
   </div>
 
   <div class="card">
     <h2><span class="n">4</span>核心机制 / 组成</h2>
-    <p>一个 Agent 的内核，是一个「被增强的大语言模型（LLM）」。Anthropic 在《Building Effective Agents》里把它叫作 augmented LLM：模型之上叠加三种基础能力——</p>
+    <p>一个 Agent 的内核，是一个「被增强的大语言模型（LLM）」。Anthropic 在《Building Effective Agents》里把它叫作 augmented LLM：模型之上叠加三种基础能力，</p>
     <ul>
       <li><b>检索（Retrieval）</b>：能去外部查资料、查数据，不是只靠脑内记忆。</li>
-      <li><b>工具（Tools）</b>：能调用外部工具——搜网页、跑代码、查数据库、发邮件等。</li>
+      <li><b>工具（Tools）</b>：能调用外部工具，搜网页、跑代码、查数据库、发邮件等。</li>
       <li><b>记忆（Memory）</b>：能记住对话过程和中间状态，跨步骤保持连贯。</li>
     </ul>
-    <p><b>Agent 真正的「本体」是循环：</b>模型先<b>观察</b>当前环境（用户目标 + 上下文里已有的信息）→ <b>决定</b>下一步做什么 → <b>调用工具行动</b> → 把工具结果<b>写回上下文</b> → 模型再观察、再决定，直到任务完成或主动交还控制权。Anthropic 的定义是「LLMs using tools based on environmental feedback in a loop」（让模型在循环中根据环境反馈使用工具）。上面三种能力只是这个循环的构件，不是 Agent 独有——所以关键不是「有工具」，而是「下一轮由模型自己决定」。</p>
+    <p><b>Agent 最关键的地方是那个循环：</b>模型先<b>观察</b>当前环境（用户目标 + 上下文里已有的信息）→ <b>决定</b>下一步做什么 → <b>调用工具行动</b> → 把工具结果<b>写回上下文</b> → 模型再观察、再决定，直到任务完成或主动交还控制权。Anthropic 的定义是「LLMs using tools based on environmental feedback in a loop」（让模型在循环中根据环境反馈使用工具）。上面三种能力只是这个循环的构件，不是 Agent 独有。所以关键不在「有没有工具」，而在「下一轮由谁决定」。</p>
     <p>从工程实现看，OpenAI Agents SDK 把一个 Agent 定义成「模型（model）+ 指令（instructions）+ 工具（tools）」，还可以加护栏（guardrails）、交接（handoffs）等配置，可以理解为同一件事的代码写法。</p>
-    <p>理解 Agent 最关键是区分它与「工作流（Workflow）」——这是 Anthropic 官方文章反复强调的核心：</p>
+    <p>理解 Agent 最关键是区分它与「工作流（Workflow）」，这是 Anthropic 官方文章反复强调的核心：</p>
     <table>
       <tr><th></th><th>工作流 Workflow</th><th>智能体 Agent</th></tr>
       <tr><td><b>控制权在谁</b></td><td>代码（预先写死流程）</td><td>模型（自己动态决定）</td></tr>
@@ -91,14 +91,14 @@
     <h2><span class="n">6</span>容易混淆的点 / 使用边界</h2>
     <ul>
       <li><b>易混淆：</b>不是「只要调用了工具的 AI」就叫 Agent；很多自动化脚本也会调工具，但流程是写死的，那是 Workflow 不是 Agent。</li>
-      <li><b>易混淆：</b>不是「越自主越好」。Anthropic 的结论是：<b>能用简单方案解决就不要上 Agent</b>——简单任务用一次普通 AI 调用就够了，盲目上 Agent 只会更贵、更慢、更不可控。</li>
+      <li><b>易混淆：</b>不是「越自主越好」。Anthropic 的结论是：<b>能用简单方案解决就不要上 Agent</b>，简单任务用一次普通 AI 调用就够了，盲目上 Agent 只会更贵、更慢、更不可控。</li>
       <li><b>使用边界：</b>Agent 适合「目标开放、步骤无法提前枚举」的任务；对于「步骤固定、结果可预测」的任务，Workflow 或直接调用反而更好。</li>
     </ul>
   </div>
 
   <div class="card">
     <h2><span class="n">7</span>自测题（检验是否真懂）</h2>
-    <div class="qa"><b>Q1：</b>Workflow 和 Agent 最本质的区别是什么？<br><b>A：</b>控制权在谁手里——Workflow 由代码预先定流程，Agent 由模型自己动态决定下一步。</div>
+    <div class="qa"><b>Q1：</b>Workflow 和 Agent 到底差在哪？<br><b>A：</b>看控制权在谁手里。Workflow 由代码预先定流程，Agent 由模型自己动态决定下一步。</div>
     <div class="qa"><b>Q2：</b>Agent 基于「被增强的 LLM」，通常叠加哪三种基础能力？<br><b>A：</b>检索（Retrieval）、工具（Tools）、记忆（Memory）；三者是构件，Agent 的关键在于模型自主决定的「观察→决定→调工具→结果回上下文」循环。</div>
     <div class="qa"><b>Q3：</b>什么样的情况下「不该」使用 Agent？<br><b>A：</b>任务简单、步骤固定、可预测时，用简单方案（一次 LLM 调用或 Workflow）即可，无需 Agent。</div>
   </div>
@@ -106,16 +106,16 @@
   <div class="card">
     <h2><span class="n">8</span>可核查的资料来源</h2>
     <ul class="src">
-      <li>Anthropic 官方工程指南《Building Effective Agents》（2024-12，作者 Erik Schluntz &amp; Barry Zhang）——定义 Agent 与 Workflow 的区分、增强型 LLM（augmented LLM）的三种能力、Agent 的「环境反馈循环」定义：<br><a href="https://www.anthropic.com/engineering/building-effective-agents">https://www.anthropic.com/engineering/building-effective-agents</a></li>
-      <li>OpenAI 官方文档《Agents SDK · Quickstart》——用代码定义一个 Agent 并运行、逐步加入工具与多 Agent 协作的最小示例：<br><a href="https://developers.openai.com/api/docs/guides/agents/quickstart">https://developers.openai.com/api/docs/guides/agents/quickstart</a></li>
-      <li>OpenAI 官方文档《Agents SDK · Agent definitions》——用代码定义一个 Agent 的核心构成（模型 + 指令 + 工具，另有护栏、交接等配置）：<br><a href="https://developers.openai.com/api/docs/guides/agents/define-agents">https://developers.openai.com/api/docs/guides/agents/define-agents</a></li>
+      <li>Anthropic 官方工程指南《Building Effective Agents》（2024-12，作者 Erik Schluntz &amp; Barry Zhang），定义 Agent 与 Workflow 的区分、增强型 LLM（augmented LLM）的三种能力、Agent 的「环境反馈循环」定义：<br><a href="https://www.anthropic.com/engineering/building-effective-agents">https://www.anthropic.com/engineering/building-effective-agents</a></li>
+      <li>OpenAI 官方文档《Agents SDK · Quickstart》，用代码定义一个 Agent 并运行、逐步加入工具与多 Agent 协作的最小示例：<br><a href="https://developers.openai.com/api/docs/guides/agents/quickstart">https://developers.openai.com/api/docs/guides/agents/quickstart</a></li>
+      <li>OpenAI 官方文档《Agents SDK · Agent definitions》，用代码定义一个 Agent 的核心构成（模型 + 指令 + 工具，另有护栏、交接等配置）：<br><a href="https://developers.openai.com/api/docs/guides/agents/define-agents">https://developers.openai.com/api/docs/guides/agents/define-agents</a></li>
     </ul>
   </div>
 
   <div class="card">
     <h2><span class="n">9</span>我的理解与核查笔记（本人填写）</h2>
-    <p><b>我的理解：</b>我以前把 AI 都看成差不多的东西——像 DeepSeek 网页版、软件里的元宝，它们帮我润色文字、写方案，但产出都停留在"文本"层面，顶多到图像和简单的视频。而 Agent 是另一回事：它能在我的授权下，自己去访问文件、调用工具，把很多原本需要"懂电脑的专业人士"才能完成的事，从头到尾帮我办完。所以我理解这是一次"工具维度"的提升——普通 AI 是让某个任务做得更快，Agent 是让我原本做不了的事变成能做——前者是在既有流程上提速，后者是把事情交出去办，我觉得这是两种不同层面的提升。</p>
-    <p><b>核查与修改：</b>我对照了资料里"Workflow 与 Agent 的区别"这一节，纠正了自己原来的一个误区：不是"会调用工具的 AI"就叫 Agent，关键要看"下一步由谁决定"——流程是预先写死的叫 Workflow，由模型自己动态决定下一步的才是 Agent。</p>
+    <p><b>我的理解：</b>我以前把 AI 都看成差不多的东西，像 DeepSeek 网页版、软件里的元宝，它们帮我润色文字、写方案，产出大多停在文字上，顶多到图片和简单的视频。Agent 是另一回事。它能在我的授权下自己去翻文件、调工具，把很多原本要「懂电脑的人」才能办完的事从头做到尾。对我来说，这就像从「帮我写得快一点」变成了「帮我把事办了」，是两个层面的提升。</p>
+    <p><b>核查与修改：</b>我对照资料里「Workflow 与 Agent 的区别」那一节，纠正了自己原来的一个误区。以前我觉得只要会调用工具的 AI 就叫 Agent，其实关键要看「下一步由谁定」：流程提前写死的是 Workflow，由模型自己动态决定下一步的才是 Agent。</p>
     <p><b>我的疑问：</b>现实里那些"自动回复客服""自动整理邮件"的功能，到底该怎么判断它算 Workflow 还是 Agent？</p>
   </div>
 

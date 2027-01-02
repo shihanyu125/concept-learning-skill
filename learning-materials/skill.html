@@ -56,7 +56,7 @@
 
   <div class="card">
     <h2><span class="n">3</span>一句话解释（我的理解）</h2>
-    <p><b>Skill 是一个「打包好的专业能力文件夹」</b>——里面装着指令、脚本、资源。AI 平时是个「全能但泛泛」的助手，一旦遇到相关任务，才打开对应的 Skill，让自己临时变成这个领域的专家。</p>
+    <p><b>Skill 是一个「打包好的专业能力文件夹」</b>，里面装着指令、脚本、资源。AI 平时是个「全能但泛泛」的助手，一旦遇到相关任务，才打开对应的 Skill，让自己临时变成这个领域的专家。</p>
     <div class="analogy">
       <b>生活类比：</b>Skill 就像给<b>新员工的一套「入职手册 + 工具包」</b>。AI 平时啥都能干但都不精；当任务涉及 Excel，它就翻开「Excel 技能包」，照里面的说明和工具操作，瞬间变成 Excel 高手。平时这套手册收在柜子里，不占地方。
     </div>
@@ -66,50 +66,50 @@
     <h2><span class="n">4</span>核心机制 / 组成</h2>
     <ul>
       <li><b>Skill = 一个文件夹</b>，核心是一个 <b>SKILL.md</b> 文件，里面写着指令，旁边还可以带脚本、资源文件。</li>
-      <li><b>SKILL.md 顶部的 YAML 元数据（frontmatter）：</b>Anthropic 的规范把 <code>name</code>（名字）和 <code>description</code>（描述）作为标准字段，其中 <code>description</code> 尤其关键——它是技能的「名片」，AI 靠它判断「什么时候该用这个技能」。不过不同平台要求不同：Claude Code 的文档明确说所有字段都是可选的、只推荐写 <code>description</code>（省略时取正文第一行）。写全 name + description 是最稳妥的做法。</li>
+      <li><b>SKILL.md 顶部的 YAML 元数据（frontmatter）：</b>Anthropic 的规范把 <code>name</code>（名字）和 <code>description</code>（描述）作为标准字段，其中 <code>description</code> 尤其关键，它是技能的「名片」，AI 靠它判断「什么时候该用这个技能」。不过不同平台要求不同：Claude Code 的文档明确说所有字段都是可选的、只推荐写 <code>description</code>（省略时取正文第一行）。写全 name + description 是最稳妥的做法。</li>
       <li><b>放在哪里：</b>Skill 可以放在个人级目录（跨项目可用），也可以放在项目级目录（只在该项目中生效）。本仓库的 concept-learner 就放在项目级 <code>.workbuddy/skills/concept-learner/SKILL.md</code>。</li>
-      <li><b>渐进式披露（progressive disclosure）：</b>AI 不会一次读完所有技能，而是分三层按需加载——先看所有技能的 name+description（判断用哪个）→ 确定相关后读该技能的 SKILL.md 全文 → 需要时再读它引用的额外文件。这样既省空间又高效。</li>
+      <li><b>渐进式披露（progressive disclosure）：</b>AI 不会一次读完所有技能，而是分三层按需加载，先看所有技能的 name+description（判断用哪个）→ 确定相关后读该技能的 SKILL.md 全文 → 需要时再读它引用的额外文件。这样既省空间又高效。</li>
       <li><b>四大特点：</b>可组合（composable）、可移植（portable）、高效（efficient）、可含可执行代码（powerful）。</li>
     </ul>
-    <div class="quote">一句话记住：Skill 把「怎么做好某件事」的方法，沉淀成一个可反复调用、按需加载的知识包。</div>
+    <div class="quote">可以这样记：Skill 把「怎么做好某件事」的方法，沉淀成一个可反复调用、按需加载的知识包。</div>
   </div>
 
   <div class="card">
     <h2><span class="n">5</span>一个具体应用场景</h2>
-    <p><b>本仓库里的 concept-learner 就是一个 Skill：</b>它把「如何学透一个概念」的方法（先定义、再拆机制、给案例、辨析边界、出自测题、查来源）打包成了可复用流程。以后你遇到任何新概念——比如「向量数据库」「正则表达式」——只要把概念名喂给它，就能复用同一套步骤生成学习资料，而不是每次重新写一遍提示词。</p>
+    <p><b>本仓库里的 concept-learner 就是一个 Skill：</b>它把「如何学透一个概念」的方法（先定义、再拆机制、给案例、辨析边界、出自测题、查来源）打包成了可复用流程。以后你遇到任何新概念，比如「向量数据库」「正则表达式」，只要把概念名喂给它，就能复用同一套步骤生成学习资料，而不是每次重新写一遍提示词。</p>
   </div>
 
   <div class="card">
     <h2><span class="n">6</span>容易混淆的点 / 使用边界</h2>
     <ul>
-      <li><b>易混淆：</b>Skill ≠ 模型本身。Skill 不是一个新的 AI，而是「装在 AI 上、让它更擅长某件事」的说明书和工具。</li>
+      <li><b>易混淆：</b>Skill ≠ 模型本身。Skill 是「装在 AI 上、让它更擅长某件事」的说明书和工具，它并没有创造一个新的 AI。</li>
       <li><b>易混淆：</b>Skill ≠ 一次性提示词（prompt）。提示词是「一段话、用完就散」；Skill 是「结构化的、可复用、按需加载」的能力包，能沉淀、能迭代、能分享。</li>
-      <li><b>易混淆：</b>Skill ≠ 记忆（Memory）。记忆存的是「这次任务/这个用户的事实与历史」，Skill 存的是「怎么做某类任务的方法」——一个记事实，一个记做法。</li>
+      <li><b>易混淆：</b>Skill ≠ 记忆（Memory）。记忆存的是「这次任务/这个用户的事实与历史」，Skill 存的是「怎么做某类任务的方法」，一个记事实，一个记做法。</li>
       <li><b>使用边界：</b>Skill 依赖 AI「决定何时加载」，所以 name 和 description 如果写得太模糊，AI 可能在该用时没触发；写好元数据是让 Skill 生效的关键。</li>
-      <li><b>使用边界：</b>不是所有任务都值得做成 Skill——步骤完全固定、不需要模型判断的一次性任务，写成脚本或 Workflow 更稳、更省；Skill 的价值在于让模型在合适的时候自己想起「该按什么方法做」。</li>
+      <li><b>使用边界：</b>不是所有任务都值得做成 Skill，步骤完全固定、不需要模型判断的一次性任务，写成脚本或 Workflow 更稳、更省；Skill 的价值在于让模型在合适的时候自己想起「该按什么方法做」。</li>
     </ul>
   </div>
 
   <div class="card">
     <h2><span class="n">7</span>自测题（检验是否真懂）</h2>
-    <div class="qa"><b>Q1：</b>SKILL.md 顶部的 YAML 元数据（frontmatter）有什么用？哪些字段要写？<br><b>A：</b>它是技能的「名片」，AI 靠 description 判断何时加载。Anthropic 规范的标准字段是 name 和 description；Claude Code 实现里所有字段可选、只推荐写 description——稳妥做法是 name 和 description 都写。</div>
-    <div class="qa"><b>Q2：</b>什么是「渐进式披露」？<br><b>A：</b>按需逐层加载信息——先读 name+description，确定相关后再读全文，需要时再读引用文件。</div>
-    <div class="qa"><b>Q3：</b>Skill 和「一次性提示词」的本质区别？<br><b>A：</b>Skill 是结构化、可复用、按需加载的能力包；提示词是一段话、用完即散。</div>
+    <div class="qa"><b>Q1：</b>SKILL.md 顶部的 YAML 元数据（frontmatter）有什么用？哪些字段要写？<br><b>A：</b>它是技能的「名片」，AI 靠 description 判断何时加载。Anthropic 规范的标准字段是 name 和 description；Claude Code 实现里所有字段可选、只推荐写 description，稳妥做法是 name 和 description 都写。</div>
+    <div class="qa"><b>Q2：</b>什么是「渐进式披露」？<br><b>A：</b>按需逐层加载信息，先读 name+description，确定相关后再读全文，需要时再读引用文件。</div>
+    <div class="qa"><b>Q3：</b>Skill 和「一次性提示词」差在哪？<br><b>A：</b>Skill 是结构化、可复用、按需加载的能力包；提示词是一段话、用完即散。</div>
   </div>
 
   <div class="card">
     <h2><span class="n">8</span>可核查的资料来源</h2>
     <ul class="src">
-      <li>Anthropic 官方公告《Introducing Agent Skills》（2025-10）——介绍 Skill 是什么（文件夹 + SKILL.md）、如何工作、四大特点：<br><a href="https://www.anthropic.com/news/skills">https://www.anthropic.com/news/skills</a></li>
-      <li>Anthropic 工程博客《Equipping agents for the real world with Agent Skills》——详解 SKILL.md 结构、YAML frontmatter、渐进式披露：<br><a href="https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</a></li>
-      <li>Claude Code 官方文档《Extend Claude with skills》——说明 Skill 的存放位置（个人级/项目级）、frontmatter 各字段哪些必填（全部可选、只推荐 description）与调用方式：<br><a href="https://code.claude.com/docs/en/skills">https://code.claude.com/docs/en/skills</a></li>
+      <li>Anthropic 官方公告《Introducing Agent Skills》（2025-10），介绍 Skill 是什么（文件夹 + SKILL.md）、如何工作、四大特点：<br><a href="https://www.anthropic.com/news/skills">https://www.anthropic.com/news/skills</a></li>
+      <li>Anthropic 工程博客《Equipping agents for the real world with Agent Skills》，详解 SKILL.md 结构、YAML frontmatter、渐进式披露：<br><a href="https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills</a></li>
+      <li>Claude Code 官方文档《Extend Claude with skills》，说明 Skill 的存放位置（个人级/项目级）、frontmatter 各字段哪些必填（全部可选、只推荐 description）与调用方式：<br><a href="https://code.claude.com/docs/en/skills">https://code.claude.com/docs/en/skills</a></li>
     </ul>
   </div>
 
   <div class="card">
     <h2><span class="n">9</span>我的理解与核查笔记（本人填写）</h2>
-    <p><b>我的理解：</b>说实话，在做这个作业之前，我对 Skill 和提示词的区别也不太分得清。但亲手做完 concept-learner 这个 Skill 之后，我大概明白了：提示词就像「随口说的一句话」，说一次就没了，下次还得重新组织语言；而 Skill 就像「做好的一套模板工具」，把「怎么学透一个概念」的整套方法固定下来，下次想学别的概念，直接把概念名塞进去就行，不用从头写一遍。它像给 AI 配了一本「专用说明书 + 工具包」，平时收着，需要的时候才翻开。</p>
-    <p><b>核查与修改：</b>我对照 Anthropic 的《Introducing Agent Skills》和 Claude Code 的官方文档核查过，纠正了两个说法：① 我原来以为 SKILL.md 顶部的 YAML「必须」写 name 和 description，查了才发现不同平台要求不一样——Claude Code 里所有字段都是可选的，只推荐写 description，不过两个都写最稳妥；② 我原来以为这个元数据只是「名字」，其实 description 是给 AI 判断「什么时候该用这个技能」用的，写模糊了 AI 可能根本不会触发。</p>
+    <p><b>我的理解：</b>说实话，做这个作业之前，我分不太清 Skill 和提示词。亲手做完 concept-learner 之后，我大概明白了。提示词像随口说的一句话，说一次就没了，下次还得重新组织语言；Skill 像做好的一套模板工具，把「怎么学透一个概念」的整套方法固定下来，下次想学别的概念，把概念名塞进去就行，不用从头再写一遍。它就像给 AI 配了一本专用说明书加一个工具包，平时收着，需要的时候才翻开。</p>
+    <p><b>核查与修改：</b>我对照 Anthropic 的《Introducing Agent Skills》和 Claude Code 的官方文档核查过，改掉了两个说法。一个是我原来以为 SKILL.md 顶部的 YAML「必须」写 name 和 description，查了才知道不同平台要求不一样。Claude Code 里所有字段都是可选的，只推荐写 description，当然两个都写最稳妥。另一个是我原来以为这个元数据只是「名字」，其实 description 是给 AI 判断「什么时候该用这个技能」用的，写模糊了 AI 可能根本不会触发。</p>
     <p><b>我的疑问：</b>我还没完全想通：Skill 和「提示词」之间到底有没有一条明确的界线？比如我把一段很长的提示词存成一个文件，算不算也是一种 Skill？</p>
   </div>
 
