@@ -40,46 +40,46 @@
   </header>
 
   <div class="card" style="background:#f0fdf4;border-color:#bbf7d0">
-    <h2 style="color:#047857">学习目标</h2>
+    <h2 style="color:#047857"><span class="n">1</span>学习目标</h2>
     <p>学完这个概念，你应该能做到：</p>
     <ul>
-      <li>解释「上下文窗口」是什么、用什么单位（token）计量</li>
+      <li>解释「上下文」与「上下文窗口」是什么、用什么单位（token）计量</li>
       <li>说清「上下文」和「长期记忆」的区别</li>
-      <li>理解「超过窗口会截断 / 遗忘」是什么意思</li>
+      <li>理解内容超过窗口时会发生什么（报错、截断，还是被挤出）</li>
     </ul>
   </div>
 
   <div class="card" style="background:#fffbeb;border-color:#fde68a">
-    <h2 style="color:#b45309">核心问题</h2>
+    <h2 style="color:#b45309"><span class="n">2</span>核心问题</h2>
     <p>带着这个问题读下面的内容：<b>模型为什么聊着聊着会「忘事」？它一次到底能「记住」多少？</b></p>
   </div>
 
   <div class="card">
-    <h2><span class="n">1</span>一句话解释（我的理解）</h2>
-    <p><b>上下文，就是大模型在回答你之前「一次性能看到的全部内容」的容量。</b>你发给它的问题、之前的对话历史、你喂给它的资料、以及它正在生成的回答，全都要装进一个固定大小的「窗口」里；窗口装不下的，它就看不见了。</p>
+    <h2><span class="n">3</span>一句话解释（我的理解）</h2>
+    <p><b>上下文，就是大模型在回答你之前「一次性能看到」的全部内容；装这些内容的固定容量上限，叫上下文窗口。</b>你发给它的问题、之前的对话历史、你喂给它的资料、以及它正在生成的回答，全都要装进这个窗口里；总长度一旦超出上限，就要么报错、要么被截断，要么由产品先把旧内容压缩或丢掉。</p>
     <div class="analogy">
-      <b>生活类比：</b>上下文像一张<b>固定大小的草稿纸 / 工作台</b>。你让 AI 写文章，它得同时看着你的要求、之前聊过的内容、参考资料、正在写的部分——这些东西全摊在台子上。台子就那么大，东西一多，最早摆上去的就被挤下去了。
+      <b>生活类比：</b>上下文窗口像一张<b>固定大小的草稿纸 / 工作台</b>。你让 AI 写文章，它得同时看着你的要求、之前聊过的内容、参考资料、正在写的部分——这些东西全摊在台子上。台子就那么大，放不下的时候，要么台子拒收（报错），要么只好把最早摆上去的纸先收走（压缩/丢弃），要么写到一半被叫停（截断）。
     </div>
   </div>
 
   <div class="card">
-    <h2><span class="n">2</span>核心机制 / 组成</h2>
+    <h2><span class="n">4</span>核心机制 / 组成</h2>
     <ul>
-      <li><b>计量单位是 token（词元）：</b>模型把文本切成最小单位来处理。粗略估算，英文里 1 个 token 大约对应 0.75 个单词（约 4 个英文字符）；中文里一个常用汉字通常对应 1~2 个 token，具体取决于模型的分词方式。</li>
+      <li><b>计量单位是 token（词元）：</b>模型把文本切成 token 来处理与计费。OpenAI 文档的规则是：英文里 1 个 token 大约对应 4 个字符（约 0.75 个单词）；中文的换算随模型分词器差异很大，常见经验值是 1 个汉字约 1~2 个 token（这是经验值，不是官方固定比例，以实际 tokenizer 计数为准）。</li>
       <li><b>上下文窗口（context window）= 单次请求能用的最大 token 总数</b>，通常包含三类：<b>输入 token</b>（你给的）+ <b>输出 token</b>（模型生成的）+ 部分模型的<b>推理 token</b>（模型「思考」用的）。</li>
-      <li><b>超限会截断：</b>一旦内容超过窗口上限，最早的内容会被「挤出去」，模型就相当于「忘了」它们（官方叫 truncated）。</li>
+      <li><b>超出窗口时会发生什么（分三种情况）：</b>① <b>输入超限</b>：请求直接被拒绝——例如 Anthropic API 返回 400 错误 <code>prompt is too long</code>；② <b>输出超限</b>：OpenAI 文档的说法是「Tokens generated in excess of the context window limit may be truncated」——超出上限的输出 token 可能被截断；③ <b>长对话里的「遗忘」</b>：聊天产品/Agent 常用压缩、摘要、丢弃早期轮次等上下文管理策略（Anthropic 称为 context editing），把内容重新塞回窗口——「最早的内容被挤出去」是这类策略的结果，而不是窗口本身的机制。</li>
       <li>不同模型窗口大小不同，例如 gpt-4o 的上下文窗口是 <b>128k token</b>。</li>
     </ul>
-    <div class="quote">窗口大小决定了 AI 一次能「记住多少」。这也是为什么聊得越久、内容越多，AI 会开始「选择性遗忘」最早的内容——窗口满了。</div>
+    <div class="quote">窗口大小决定了 AI 一次能「记住多少」。聊得越久、内容越多，产品就不得不压缩或丢弃较早的内容，AI 看起来就像开始「选择性遗忘」。而且就算内容都还在窗口内，模型对信息的利用也不是完全平等的——Anthropic 把「上下文变长后模型检索与推理能力下降」称为 <b>context rot</b>（上下文腐化）。</div>
   </div>
 
   <div class="card">
-    <h2><span class="n">3</span>一个具体应用场景</h2>
-    <p><b>对话里的「上下文用量」：</b>你之前在用 AI 时看到每个聊天框都有一条「上下文用量」进度条，指的就是这个——我们聊的每一句、中间跑的每一条命令，都在占用这张「草稿纸」。当它快满时，AI 就会优先记住最近的对话、淡忘最早的一些细节。</p>
+    <h2><span class="n">5</span>一个具体应用场景</h2>
+    <p><b>对话里的「上下文用量」：</b>你之前在用 AI 时看到每个聊天框都有一条「上下文用量」进度条，指的就是这个——我们聊的每一句、中间跑的每一条命令，都在占用这张「草稿纸」。当它快满时，产品通常会压缩历史或丢掉最早的几轮，这就是你感觉它「忘了前面说过什么」的原因——不是模型自己想忘，而是上下文管理策略在起作用。</p>
   </div>
 
   <div class="card">
-    <h2><span class="n">4</span>容易混淆的点 / 使用边界</h2>
+    <h2><span class="n">6</span>容易混淆的点 / 使用边界</h2>
     <ul>
       <li><b>易混淆：</b>上下文 ≠ 长期记忆。上下文是「这一次对话当下能看到的」，用完即散；长期记忆是「跨对话持久保存」的，两者不是一回事。</li>
       <li><b>易混淆：</b>上下文窗口 ≠ 输出长度。窗口是「输入+输出+推理」的总和，不只是模型能写多长。</li>
@@ -88,25 +88,25 @@
   </div>
 
   <div class="card">
-    <h2><span class="n">5</span>自测题（检验是否真懂）</h2>
+    <h2><span class="n">7</span>自测题（检验是否真懂）</h2>
     <div class="qa"><b>Q1：</b>「上下文窗口」到底是什么？<br><b>A：</b>单次请求可用的最大 token 总量，包含输入 token、输出 token（和部分模型的推理 token）。</div>
     <div class="qa"><b>Q2：</b>token 是什么？<br><b>A：</b>模型切分文本的最小单位，模型用它来计量输入和输出。</div>
-    <div class="qa"><b>Q3：</b>内容超过上下文窗口会怎样？<br><b>A：</b>会被截断，最早的内容被「挤出去」，模型相当于遗忘了它们。</div>
+    <div class="qa"><b>Q3：</b>内容超过上下文窗口会怎样？<br><b>A：</b>分情况：输入超限通常直接报错（如 Anthropic 的 <code>prompt is too long</code>）；输出超限可能被截断（OpenAI 文档）；长对话里看到的「忘事」多来自产品侧的压缩/丢弃策略。</div>
   </div>
 
   <div class="card">
-    <h2><span class="n">6</span>可核查的资料来源</h2>
+    <h2><span class="n">8</span>可核查的资料来源</h2>
     <ul class="src">
-      <li>OpenAI 官方文档《Conversation state》之「Managing the context window」——定义 context window、token 计量、截断行为与 128k 示例：<br><a href="https://developers.openai.com/docs/guides/conversation-state">https://developers.openai.com/docs/guides/conversation-state</a></li>
-      <li>Anthropic 官方公告《Managing context on the Claude Developer Platform》——介绍上下文编辑（context editing）与记忆工具，应对长任务超出上下文窗口的问题：<br><a href="https://www.anthropic.com/news/context-management">https://www.anthropic.com/news/context-management</a></li>
-      <li>Anthropic 官方文档《Context windows》——说明上下文窗口的工作机制、「context rot」现象与 token 计数：<br><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">https://platform.claude.com/docs/en/build-with-claude/context-windows</a></li>
+      <li>OpenAI 官方文档《Conversation state》之「Managing the context window」——定义 context window、输入/输出/推理 token 三类计量、token 估算（英文约 4 字符/token）以及输出超限可能被截断：<br><a href="https://developers.openai.com/docs/guides/conversation-state">https://developers.openai.com/docs/guides/conversation-state</a></li>
+      <li>Anthropic 官方公告《Managing context on the Claude Developer Platform》——介绍上下文编辑（context editing）与记忆工具，即长任务中主动清理/压缩上下文的产品侧做法（对应上文「长对话遗忘」的第三种情况）：<br><a href="https://www.anthropic.com/news/context-management">https://www.anthropic.com/news/context-management</a></li>
+      <li>Anthropic 官方文档《Context windows》——说明上下文窗口的工作机制、输入超限与触顶停止的行为，以及「context rot」现象：<br><a href="https://platform.claude.com/docs/en/build-with-claude/context-windows">https://platform.claude.com/docs/en/build-with-claude/context-windows</a></li>
     </ul>
   </div>
 
   <div class="card">
-    <h2><span class="n">7</span>我的理解与核查笔记（本人填写）</h2>
-    <p><b>我的理解：</b>我理解上下文有两个鲜明的特点。一个是「平等」——窗口里装进去的每一条信息，AI 都一视同仁地记住，不会像人脑那样只对某些事印象深、把别的淡忘。另一个是「有容量」——它就像一张大小固定的草稿纸，装满了最早的内容就会被挤出去、相当于忘了，这一点挺让人遗憾的。读完后我也分清了：上下文是「这一次对话当下」能看到的，用完即散；而「长期记忆」是能跨对话一直保存的东西，两者不是一回事。</p>
-    <p><b>核查与修改：</b>我对照 OpenAI 的官方文档核查过，纠正了自己的一个误区——原来我容易把「上下文」直接当成「记忆」，现在明白它只是单次对话的临时窗口，超过上限会被截断（truncated），并不是真正的长期存储。</p>
+    <h2><span class="n">9</span>我的理解与核查笔记（本人填写）</h2>
+    <p><b>我的理解：</b>我以前以为窗口里的信息，AI 是「一视同仁」地记住的。写完这份资料才发现不是：窗口是一张大小固定的草稿纸，内容一多，产品就不得不压缩或丢掉最早的几轮；而且就算内容都在窗口里，长内容里的信息被用到的程度也不一样——Anthropic 把它叫「context rot」（上下文腐化）。另一个收获是分清了：上下文是「这一次对话当下」能看到的，用完即散；而「长期记忆」是能跨对话一直保存的东西，两者不是一回事。</p>
+    <p><b>核查与修改：</b>我对照 OpenAI 和 Anthropic 的官方文档核查过，先纠正了一个误区——原来容易把「上下文」直接当成「记忆」，现在明白它只是单次请求的临时窗口。还把「内容超限」的说法改准了：输入超限会直接报错（如 Anthropic 的 <code>prompt is too long</code>），输出超限才可能被截断（truncated）；所谓「最早的内容被挤出去」，其实是聊天产品压缩或丢弃历史的结果，不是窗口本身的机制。</p>
     <p><b>我的疑问：</b>既然上下文有容量限制，那市面上说「能记住你的偏好」的 AI，到底靠的是长期记忆机制，还是每次重新把历史塞进上下文？</p>
   </div>
 
